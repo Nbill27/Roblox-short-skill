@@ -1,0 +1,151 @@
+{
+ "generatedBy": "audio/make-scene-sounds.mjs",
+ "seed": 41,
+ "sampleRate": 48000,
+ "sounds": [
+  {
+   "name": "car_horn",
+   "seconds": 0.55,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -9.4,
+   "momentaryLufs": -6.4,
+   "naiveLu": -2,
+   "file": "car_horn.wav"
+  },
+  {
+   "name": "police_whistle",
+   "seconds": 0.75,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -9.2,
+   "momentaryLufs": -3.7,
+   "naiveLu": -4,
+   "file": "police_whistle.wav"
+  },
+  {
+   "name": "group_laugh",
+   "seconds": 1.6,
+   "peakDbfs": -1.4,
+   "rmsDbfs": -15.4,
+   "momentaryLufs": -10.8,
+   "naiveLu": -5,
+   "file": "group_laugh.wav"
+  },
+  {
+   "name": "laugh_small",
+   "seconds": 0.9,
+   "peakDbfs": -1.4,
+   "rmsDbfs": -13.6,
+   "momentaryLufs": -9.9,
+   "naiveLu": -9,
+   "file": "laugh_small.wav"
+  },
+  {
+   "name": "brake_squeal",
+   "seconds": 0.6,
+   "peakDbfs": -1.9,
+   "rmsDbfs": -9.5,
+   "momentaryLufs": -4.1,
+   "naiveLu": -7,
+   "file": "brake_squeal.wav"
+  },
+  {
+   "name": "bite_crunch",
+   "seconds": 0.5,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -23.1,
+   "momentaryLufs": -16.2,
+   "naiveLu": -3,
+   "file": "bite_crunch.wav"
+  },
+  {
+   "name": "rain_patter",
+   "seconds": 2.5,
+   "peakDbfs": -3.1,
+   "rmsDbfs": -22.8,
+   "momentaryLufs": -15.3,
+   "naiveLu": -13,
+   "file": "rain_patter.wav"
+  },
+  {
+   "name": "thud_big",
+   "seconds": 0.9,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -13.7,
+   "momentaryLufs": -11,
+   "naiveLu": -3,
+   "file": "thud_big.wav"
+  },
+  {
+   "name": "sparkle_pop",
+   "seconds": 0.5,
+   "peakDbfs": -1.9,
+   "rmsDbfs": -13.6,
+   "momentaryLufs": -7.7,
+   "naiveLu": -9,
+   "file": "sparkle_pop.wav"
+  },
+  {
+   "name": "fall_whistle",
+   "seconds": 0.85,
+   "peakDbfs": 0,
+   "rmsDbfs": -5.9,
+   "momentaryLufs": -1.8,
+   "naiveLu": -11,
+   "file": "fall_whistle.wav"
+  },
+  {
+   "name": "quack",
+   "seconds": 0.85,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -18.4,
+   "momentaryLufs": -15.3,
+   "naiveLu": -2,
+   "file": "quack.wav"
+  },
+  {
+   "name": "frog_croak",
+   "seconds": 0.9,
+   "peakDbfs": -0.9,
+   "rmsDbfs": -16.1,
+   "momentaryLufs": -14.2,
+   "naiveLu": -5,
+   "file": "frog_croak.wav"
+  },
+  {
+   "name": "cat_meow",
+   "seconds": 0.8,
+   "peakDbfs": -1.1,
+   "rmsDbfs": -10.5,
+   "momentaryLufs": -5.1,
+   "naiveLu": -6,
+   "file": "cat_meow.wav"
+  },
+  {
+   "name": "penguin_chirp",
+   "seconds": 0.8,
+   "peakDbfs": -1.7,
+   "rmsDbfs": -10,
+   "momentaryLufs": -3.8,
+   "naiveLu": -7,
+   "file": "penguin_chirp.wav"
+  },
+  {
+   "name": "fox_yip",
+   "seconds": 0.75,
+   "peakDbfs": -1.1,
+   "rmsDbfs": -17.4,
+   "momentaryLufs": -11.1,
+   "naiveLu": -5,
+   "file": "fox_yip.wav"
+  },
+  {
+   "name": "coin_rain",
+   "seconds": 2.2,
+   "peakDbfs": -2.5,
+   "rmsDbfs": -20.4,
+   "momentaryLufs": -12.3,
+   "naiveLu": -11,
+   "file": "coin_rain.wav"
+  }
+ ]
+}
