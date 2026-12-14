@@ -1,0 +1,5379 @@
+{
+ "version": 2,
+ "kit": "roblox-shorts",
+ "kit_version": "4.2.0",
+ "counts": {
+  "glb_models": 116,
+  "animatable": 52,
+  "rigged_parts": 235,
+  "night_models": 11,
+  "procedural_vehicle_kinds": 12,
+  "world_kinds": 8,
+  "room_kinds": 7,
+  "town_rule_animals": 5,
+  "scene_sounds": 16
+ },
+ "sheets": [
+  {
+   "file": "catalog/models-01-vehicles.jpg",
+   "description": "GLB vehicles (rigged wheels/doors, taxi/bus/police/ambulance identities)",
+   "width": 1600,
+   "height": 1516,
+   "bytes": 245970
+  },
+  {
+   "file": "catalog/models-02-buildings.jpg",
+   "description": "GLB buildings (signage, side windows, night zones)",
+   "width": 1320,
+   "height": 1668,
+   "bytes": 238045
+  },
+  {
+   "file": "catalog/models-03-npcs.jpg",
+   "description": "GLB NPCs (readable faces, distinct costumes; Classic() is the acting rig)",
+   "width": 1600,
+   "height": 1147,
+   "bytes": 173277
+  },
+  {
+   "file": "catalog/models-04-animals.jpg",
+   "description": "GLB animals (real scale, leg/head/tail rigged)",
+   "width": 1600,
+   "height": 778,
+   "bytes": 95152
+  },
+  {
+   "file": "catalog/models-05-indonesian-pack.jpg",
+   "description": "Indonesian pack: warung, becak, angkot, motor_ojek, gerobak_bakso, lapak_pasar, musholla, rumah_kampung, sawah, pohon_kelapa, npc_ojek/satpam/siswa/pedagang",
+   "width": 1320,
+   "height": 2480,
+   "bytes": 296154
+  },
+  {
+   "file": "catalog/models-06-food-handprops.jpg",
+   "description": "GLB food + hand props (real scale)",
+   "width": 1600,
+   "height": 1516,
+   "bytes": 149659
+  },
+  {
+   "file": "catalog/models-07-furniture-interior.jpg",
+   "description": "GLB furniture + interior (meja_kelas, papan_tulis, dapur_set, rak_toko)",
+   "width": 1320,
+   "height": 2480,
+   "bytes": 289778
+  },
+  {
+   "file": "catalog/models-08-street-props.jpg",
+   "description": "GLB street props (real scale)",
+   "width": 1600,
+   "height": 1885,
+   "bytes": 280811
+  },
+  {
+   "file": "catalog/models-09-nature.jpg",
+   "description": "GLB nature (payung_pantai, perahu, batu_hutan, jamur, gunung, pagar_kebun, tanaman_kebun)",
+   "width": 1320,
+   "height": 2074,
+   "bytes": 251206
+  },
+  {
+   "file": "catalog/engine-01-vehicles-driver.jpg",
+   "description": "Procedural vehicles + seated driver (seatIn/drive): sedan hatch pickup van bus taxi police icecream truck angkot motor becak",
+   "width": 1600,
+   "height": 1380,
+   "bytes": 135307
+  },
+  {
+   "file": "catalog/engine-02-faces.jpg",
+   "description": "Classic faces + blink + dialogue-only lip-sync",
+   "width": 1600,
+   "height": 1796,
+   "bytes": 153071
+  },
+  {
+   "file": "catalog/engine-03-poses.jpg",
+   "description": "Poses: sit drive holdTwo kneel lie hug throw dance wave enter hop walk run",
+   "width": 1600,
+   "height": 1966,
+   "bytes": 167654
+  },
+  {
+   "file": "catalog/engine-04-uniforms-wearables.jpg",
+   "description": "Uniforms (ojek/satpam/school/pedagang), wearables, hair, body types, someone(seed) variety",
+   "width": 1600,
+   "height": 3931,
+   "bytes": 324134
+  },
+  {
+   "file": "catalog/engine-05-sets.jpg",
+   "description": "World kinds (beach/forest/mountain/farm/city) + rooms (kitchen/shop/classroom)",
+   "width": 1412,
+   "height": 1226,
+   "bytes": 251036
+  },
+  {
+   "file": "catalog/engine-06-weather-sky.jpg",
+   "description": "Weather (rain/storm), skies (dusk/sunset/night-stars), traffic light states",
+   "width": 1600,
+   "height": 1086,
+   "bytes": 152493
+  },
+  {
+   "file": "catalog/engine-07-life-glb.jpg",
+   "description": "life() NPC people/cars with drivers + GLB models in world",
+   "width": 1412,
+   "height": 962,
+   "bytes": 117066
+  },
+  {
+   "file": "catalog/engine-08-townrule.jpg",
+   "description": "Town-rule template: proceduralAnimal duck/frog/cat/penguin/fox + coinSystem rain/coinPile (sounds quack, frog_croak, cat_meow, penguin_chirp, fox_yip, coin_rain)",
+   "width": 1600,
+   "height": 1000,
+   "bytes": 148685
+  }
+ ],
+ "models": [
+  {
+   "id": "ambulance",
+   "file": "template/models/ambulance.glb",
+   "title": "Ambulance",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.47,
+    "y": 2.47,
+    "z": 5.46
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rear_r": {
+     "axis": "y"
+    },
+    "door_rear_l": {
+     "axis": "y"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_fl",
+    "door_rear_r",
+    "door_rear_l",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 9,
+   "triangle_count": 3228,
+   "bytes": 354932,
+   "sha256": "a50b048678d641b7b67a96c4d26b20a9e9b5a4abb3667ed3f24d2c7c440fc3a6",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Ambulance. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "angkot",
+   "file": "template/models/angkot.glb",
+   "title": "Angkot",
+   "class": "vehicle",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 2.27,
+    "y": 2.229,
+    "z": 4.76
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_sliding": {
+     "axis": "z",
+     "slide": true
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_fl",
+    "door_sliding",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 8,
+   "triangle_count": 2808,
+   "bytes": 309044,
+   "sha256": "b14db12f9f947425dbf081bf1fdf37f25fb9692f12ba6ae1ded1312ba759bc58",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Angkot: pintu geser kanan (door_sliding, slide sumbu z), papan rute 01, tulisan ANGKOT."
+  },
+  {
+   "id": "animal_bird",
+   "file": "template/models/animal_bird.glb",
+   "title": "Blue Bird",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.251,
+    "y": 0.36,
+    "z": 0.431
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "wing_right": {
+     "axis": "z"
+    },
+    "wing_left": {
+     "axis": "z"
+    },
+    "leg_right": {
+     "axis": "x"
+    },
+    "leg_left": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "wing_right",
+    "wing_left",
+    "leg_right",
+    "leg_left",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.001,
+    "z": 0.011
+   },
+   "mesh_count": 7,
+   "triangle_count": 1028,
+   "bytes": 116028,
+   "sha256": "f42dd8ce39ca7ac59545df918bda268c690841e7a9294a5bf12f61e183cc7350",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_cat",
+   "file": "template/models/animal_cat.glb",
+   "title": "Pet Cat",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.201,
+    "y": 0.472,
+    "z": 0.766
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "leg_fr": {
+     "axis": "x"
+    },
+    "leg_fl": {
+     "axis": "x"
+    },
+    "leg_rr": {
+     "axis": "x"
+    },
+    "leg_rl": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "leg_fr",
+    "leg_fl",
+    "leg_rr",
+    "leg_rl",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.046
+   },
+   "mesh_count": 7,
+   "triangle_count": 1450,
+   "bytes": 161700,
+   "sha256": "84678c0d2d36887383d0d28c23b92d057735a9029b7fb61f23c337d676ab0f78",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_cow",
+   "file": "template/models/animal_cow.glb",
+   "title": "Farm Cow",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.932,
+    "y": 1.573,
+    "z": 2.51
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "leg_fr": {
+     "axis": "x"
+    },
+    "leg_fl": {
+     "axis": "x"
+    },
+    "leg_rr": {
+     "axis": "x"
+    },
+    "leg_rl": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "leg_fr",
+    "leg_fl",
+    "leg_rr",
+    "leg_rl",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.009,
+    "z": 0.084
+   },
+   "mesh_count": 7,
+   "triangle_count": 2152,
+   "bytes": 237376,
+   "sha256": "bfcb821291cec165868ca25e85b5b1ead26e62005765a75ef404b1092329e13a",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_dog",
+   "file": "template/models/animal_dog.glb",
+   "title": "Friendly Dog",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.4,
+    "y": 0.717,
+    "z": 1.16
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "leg_fr": {
+     "axis": "x"
+    },
+    "leg_fl": {
+     "axis": "x"
+    },
+    "leg_rr": {
+     "axis": "x"
+    },
+    "leg_rl": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "leg_fr",
+    "leg_fl",
+    "leg_rr",
+    "leg_rl",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.065
+   },
+   "mesh_count": 7,
+   "triangle_count": 1442,
+   "bytes": 160728,
+   "sha256": "a2ca6aef41e042ca781ec8f3a16e5e3e0624e28433ae39e72db0f6108703e1c2",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_duck",
+   "file": "template/models/animal_duck.glb",
+   "title": "Toy Duck",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.405,
+    "y": 0.51,
+    "z": 0.696
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "wing_right": {
+     "axis": "z"
+    },
+    "wing_left": {
+     "axis": "z"
+    },
+    "leg_right": {
+     "axis": "x"
+    },
+    "leg_left": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "wing_right",
+    "wing_left",
+    "leg_right",
+    "leg_left",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.001,
+    "z": 0.018
+   },
+   "mesh_count": 7,
+   "triangle_count": 1092,
+   "bytes": 122828,
+   "sha256": "b1f14cb360af096f3138c9d08a64169ff1b5ebd1e46d24f3f97c7bbc986af8af",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_horse",
+   "file": "template/models/animal_horse.glb",
+   "title": "Farm Horse",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.66,
+    "y": 2.011,
+    "z": 2.445
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "leg_fr": {
+     "axis": "x"
+    },
+    "leg_fl": {
+     "axis": "x"
+    },
+    "leg_rr": {
+     "axis": "x"
+    },
+    "leg_rl": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "leg_fr",
+    "leg_fl",
+    "leg_rr",
+    "leg_rl",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.083
+   },
+   "mesh_count": 7,
+   "triangle_count": 1344,
+   "bytes": 150108,
+   "sha256": "a8c01694a057ee5f5d7e176865491d60421446d863b1a5f7e24fc22ffff13db6",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "animal_rabbit",
+   "file": "template/models/animal_rabbit.glb",
+   "title": "Pet Rabbit",
+   "class": "character",
+   "category": "animals",
+   "scale_class": "animal-true",
+   "size_m": {
+    "x": 0.3,
+    "y": 0.652,
+    "z": 0.597
+   },
+   "animatable": true,
+   "rigged": {
+    "head": {
+     "axis": "y"
+    },
+    "leg_fr": {
+     "axis": "x"
+    },
+    "leg_fl": {
+     "axis": "x"
+    },
+    "leg_rr": {
+     "axis": "x"
+    },
+    "leg_rl": {
+     "axis": "x"
+    },
+    "tail": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "body",
+    "head",
+    "leg_fr",
+    "leg_fl",
+    "leg_rr",
+    "leg_rl",
+    "tail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.003
+   },
+   "mesh_count": 7,
+   "triangle_count": 1230,
+   "bytes": 137724,
+   "sha256": "d4cc61e6f905c5c38c77a2df40c585b4ad64921257e17dbfed528138c6c529c0",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal)."
+  },
+  {
+   "id": "apartment_block",
+   "file": "template/models/apartment_block.glb",
+   "title": "Apartment Block",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 7.65,
+    "y": 6.72,
+    "z": 7.252
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "entrance_36",
+    "window_mullion_h_35",
+    "window_mullion_v_34",
+    "window_glass_33",
+    "window_frame_32",
+    "window_mullion_h_31",
+    "window_mullion_v_30",
+    "window_glass_29",
+    "window_frame_28",
+    "window_mullion_h_27",
+    "window_mullion_v_26",
+    "window_glass_25",
+    "window_frame_24",
+    "window_mullion_h_23",
+    "window_mullion_v_22",
+    "window_glass_21",
+    "window_frame_20",
+    "window_mullion_h_19",
+    "window_mullion_v_18",
+    "window_glass_17",
+    "window_frame_16",
+    "window_mullion_h_15",
+    "window_mullion_v_14",
+    "window_glass_13",
+    "window_frame_12",
+    "window_mullion_h_11",
+    "window_mullion_v_10",
+    "window_glass_9",
+    "window_frame_8",
+    "window_mullion_h_7",
+    "window_mullion_v_6",
+    "window_glass_5",
+    "window_frame_4",
+    "flat_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "side_windows",
+    "apartment_sign"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.501
+   },
+   "mesh_count": 38,
+   "triangle_count": 2184,
+   "bytes": 263268,
+   "sha256": "c58a599d309f2aa320938254b2b013ab1f9fbcaa2b797c1f969eb43d92bc2843",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Apartment Block. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "armchair",
+   "file": "template/models/armchair.glb",
+   "title": "Upholstered Armchair",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.0,
+    "y": 1.03,
+    "z": 0.85
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "armchair"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.015
+   },
+   "mesh_count": 1,
+   "triangle_count": 200,
+   "bytes": 22676,
+   "sha256": "eebf28b6b59612f6b22f157c74778a353d719e770dcd4b0615696fcd4d30fd1b",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Padded toy-style armchair with separate cushions and wooden feet."
+  },
+  {
+   "id": "batu_hutan",
+   "file": "template/models/batu_hutan.glb",
+   "title": "Batu Hutan",
+   "class": "nature",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 1.82,
+    "y": 0.792,
+    "z": 1.288
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "rocks"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.04,
+    "z": 0.027
+   },
+   "mesh_count": 1,
+   "triangle_count": 664,
+   "bytes": 72796,
+   "sha256": "1b61d5b0040459acbc7bcff3aa57f1313bb8090bd08d60d77f35a42bf1c46004",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Kelompok batu berlumut."
+  },
+  {
+   "id": "becak",
+   "file": "template/models/becak.glb",
+   "title": "Becak",
+   "class": "vehicle-light",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 1.41,
+    "y": 1.95,
+    "z": 2.419
+   },
+   "animatable": true,
+   "rigged": {
+    "handlebar": {
+     "axis": "y"
+    },
+    "pedal_crank": {
+     "axis": "x"
+    },
+    "wheel_front_right": {
+     "axis": "x"
+    },
+    "wheel_front_left": {
+     "axis": "x"
+    },
+    "wheel_rear": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "becak",
+    "handlebar",
+    "pedal_crank",
+    "wheel_front_right",
+    "wheel_front_left",
+    "wheel_rear"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.11
+   },
+   "mesh_count": 6,
+   "triangle_count": 1746,
+   "bytes": 193156,
+   "sha256": "28570b7a8c2dd87ac3f652c1a5aa8f85f45ff6b216714a3523e0691f20c3af48",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Becak kayuh: bangku penumpang depan, kanopi, 3 roda berputar (wheel_*), pedal_crank, handlebar."
+  },
+  {
+   "id": "bed",
+   "file": "template/models/bed.glb",
+   "title": "Single Bed",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.05,
+    "y": 1.05,
+    "z": 2.17
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "bed"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 72,
+   "bytes": 8812,
+   "sha256": "6f10e31b66125e41abf756ad2c0673bec775ac717e714ae8fd055285a1f201ad",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Single bed with wooden frame, mattress, pillow, blanket and headboard."
+  },
+  {
+   "id": "bicycle",
+   "file": "template/models/bicycle.glb",
+   "title": "City Bicycle",
+   "class": "vehicle-light",
+   "category": "vehicles",
+   "scale_class": "vehicle-true",
+   "size_m": {
+    "x": 0.76,
+    "y": 1.143,
+    "z": 1.983
+   },
+   "animatable": true,
+   "rigged": {
+    "handlebar": {
+     "axis": "y"
+    },
+    "pedal_crank": {
+     "axis": "x"
+    },
+    "wheel_front": {
+     "axis": "x"
+    },
+    "wheel_rear": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "frame",
+    "handlebar",
+    "pedal_crank",
+    "wheel_front",
+    "wheel_rear"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 5,
+   "triangle_count": 1044,
+   "bytes": 116492,
+   "sha256": "025ecb8c095bd5f45308e7fa39fa91f8c4dd553f71ac9d688f1263e719cecf68",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "City Bicycle, detailed static Roblox-style vehicle; front faces +Z."
+  },
+  {
+   "id": "bookshelf",
+   "file": "template/models/bookshelf.glb",
+   "title": "Bookshelf",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.16,
+    "y": 1.95,
+    "z": 0.36
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "shelf"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 768,
+   "bytes": 84020,
+   "sha256": "0be976b91191ac9fa8609954d99ceeee84cedd24ed22884e7160352a886ef311",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Open wooden bookcase with three shelves of colourful books."
+  },
+  {
+   "id": "burger",
+   "file": "template/models/burger.glb",
+   "title": "Cheeseburger",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.21,
+    "y": 0.144,
+    "z": 0.21
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "plate",
+    "burger"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 736,
+   "bytes": 81232,
+   "sha256": "5c20e8733119eba41e4a708ed63511909114748fb10a8ec173addec99f4dd8a5",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Layered toy burger with buns, patty, cheese, lettuce and sesame seeds."
+  },
+  {
+   "id": "bus_stop",
+   "file": "template/models/bus_stop.glb",
+   "title": "Bus Stop Shelter",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 3.573,
+    "y": 2.525,
+    "z": 1.296
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "route_sign_6",
+    "bench_5",
+    "back_glass_4",
+    "roof_3",
+    "support_2",
+    "support_1",
+    "halte_sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.347,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 684,
+   "bytes": 79036,
+   "sha256": "aa2b6bb13eb36df3a255c5cd85436c19b50acfd2e61bd3d789e52e9c55089e40",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Open shelter with glass back panel, roof, bench and route sign."
+  },
+  {
+   "id": "bush",
+   "file": "template/models/bush.glb",
+   "title": "Decorative Bush",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 2.056,
+    "y": 1.141,
+    "z": 1.164
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "foliage_4",
+    "foliage_3",
+    "foliage_2",
+    "foliage_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.032,
+    "z": 0.07
+   },
+   "mesh_count": 4,
+   "triangle_count": 1280,
+   "bytes": 141496,
+   "sha256": "b2ee7d26ee0cd0474e6446c090cd266897d2c3c9d1fc7e185880c3c232607810",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Clustered foliage shrub in a low rectangular planter."
+  },
+  {
+   "id": "cafe_shop",
+   "file": "template/models/cafe_shop.glb",
+   "title": "Corner Cafe",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 6.95,
+    "y": 4.965,
+    "z": 8.275
+   },
+   "animatable": true,
+   "rigged": {
+    "front_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "shop_sign_23",
+    "awning_stripe_22",
+    "awning_stripe_21",
+    "awning_stripe_20",
+    "awning_stripe_19",
+    "awning_stripe_18",
+    "awning_stripe_17",
+    "awning_16",
+    "chimney_15",
+    "window_mullion_h_14",
+    "window_mullion_v_13",
+    "window_glass_12",
+    "window_frame_11",
+    "window_mullion_h_10",
+    "window_mullion_v_9",
+    "window_glass_8",
+    "window_frame_7",
+    "gable_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "roof_tiles",
+    "front_door",
+    "side_windows",
+    "signage_text",
+    "cafe_props"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 1.163
+   },
+   "mesh_count": 25,
+   "triangle_count": 1430,
+   "bytes": 172516,
+   "sha256": "2e8faf5a5baaa522747121497b8294822a60f36188c89a5ecbcf099480734a0b",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Corner Cafe. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "car_sedan",
+   "file": "template/models/car_sedan.glb",
+   "title": "Compact Sedan",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.27,
+    "y": 1.69,
+    "z": 4.475
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_rr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rl": {
+     "axis": "y"
+    },
+    "steering_wheel": {
+     "axis": "x"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_rr",
+    "door_fl",
+    "door_rl",
+    "steering_wheel",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.017
+   },
+   "mesh_count": 10,
+   "triangle_count": 1544,
+   "bytes": 173868,
+   "sha256": "c6196f65923778d697505c06fa108ef89348bb7ac9ee077f5e317dbb387e5509",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Compact Sedan. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "cash_register",
+   "file": "template/models/cash_register.glb",
+   "title": "Cash Register",
+   "class": "prop",
+   "category": "retail",
+   "scale_class": "desk-prop",
+   "size_m": {
+    "x": 0.42,
+    "y": 0.471,
+    "z": 0.418
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "register"
+   ],
+   "night": false,
+   "place_y_m": 0.75,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.002
+   },
+   "mesh_count": 1,
+   "triangle_count": 456,
+   "bytes": 50368,
+   "sha256": "27478fea59be813201970ec84eb715fc5648ef3c1fd793b2223cd50b8d192d19",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Point-of-sale register with keypad and customer-facing display."
+  },
+  {
+   "id": "chair",
+   "file": "template/models/chair.glb",
+   "title": "Dining Chair",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 0.46,
+    "y": 0.98,
+    "z": 0.448
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "chair"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.004
+   },
+   "mesh_count": 1,
+   "triangle_count": 108,
+   "bytes": 12712,
+   "sha256": "7a3f735723a162308cefaef8169a058154e7755c5a2393206ff6182e0974d94f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Wooden four-leg chair with broad seat and tall back."
+  },
+  {
+   "id": "city_bus",
+   "file": "template/models/city_bus.glb",
+   "title": "City Bus",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.71,
+    "y": 2.96,
+    "z": 7.36
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_rr": {
+     "axis": "y"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_rr",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 2244,
+   "bytes": 247340,
+   "sha256": "1c393911fe0aa5547afbe2ceefad5a5678c4cec1dba4b0cbc396cd3d44cda7b1",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "City Bus. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "coffee_mug",
+   "file": "template/models/coffee_mug.glb",
+   "title": "Coffee Mug",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.122,
+    "y": 0.102,
+    "z": 0.082
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "mug"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.019,
+    "z": -0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 208,
+   "bytes": 23596,
+   "sha256": "301ad7451f08f68bd106cec6df924befa8922cd7eeb97b002c9de906cdd255e1",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Ceramic mug filled with coffee and side handle."
+  },
+  {
+   "id": "construction_barrier",
+   "file": "template/models/construction_barrier.glb",
+   "title": "Construction Barrier",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.936,
+    "y": 1.034,
+    "z": 0.573
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "foot_6",
+    "foot_5",
+    "hazard_stripe_4",
+    "hazard_stripe_3",
+    "hazard_stripe_2",
+    "barrier_body_1",
+    "barrier_stripes"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.014
+   },
+   "mesh_count": 7,
+   "triangle_count": 132,
+   "bytes": 19596,
+   "sha256": "ab42f8b3e7faaf2b1f758b3709cc519063f269a83509cf6fb7a42e2d97fb13c9",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Red and white striped road barrier with weighted feet."
+  },
+  {
+   "id": "dapur_set",
+   "file": "template/models/dapur_set.glb",
+   "title": "Dapur Set",
+   "class": "furniture",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 2.6,
+    "y": 2.425,
+    "z": 0.745
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "kitchen"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.003
+   },
+   "mesh_count": 1,
+   "triangle_count": 968,
+   "bytes": 105604,
+   "sha256": "642045c939ec0fff2bc33d7e7aa1f74776b82f86a99d3a8062906ef4c3506dfa",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Kitchen set: kompor+panci, wastafel, lemari atas, toples bumbu."
+  },
+  {
+   "id": "delivery_van",
+   "file": "template/models/delivery_van.glb",
+   "title": "Delivery Van",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.42,
+    "y": 2.27,
+    "z": 5.16
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rear_r": {
+     "axis": "y"
+    },
+    "door_rear_l": {
+     "axis": "y"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_fl",
+    "door_rear_r",
+    "door_rear_l",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 9,
+   "triangle_count": 2304,
+   "bytes": 255072,
+   "sha256": "d2bc852021fc4c40ef44c49678f8af6781deffe16e3e05966737ed68e0a36505",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Delivery Van. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "desktop_computer",
+   "file": "template/models/desktop_computer.glb",
+   "title": "Desktop Computer",
+   "class": "prop",
+   "category": "electronics",
+   "scale_class": "desk-prop",
+   "size_m": {
+    "x": 0.869,
+    "y": 0.542,
+    "z": 0.619
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "monitor",
+    "keyboard",
+    "mouse",
+    "tower"
+   ],
+   "night": false,
+   "place_y_m": 0.75,
+   "origin_offset_m": {
+    "x": -0.08,
+    "z": 0.08
+   },
+   "mesh_count": 4,
+   "triangle_count": 740,
+   "bytes": 82916,
+   "sha256": "7fdf6169d2487a7ee63a6b1d05d5113bcfbe407279e35264d4f3307e92ca8d7d",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Desktop monitor, stand, keyboard, mouse and PC tower."
+  },
+  {
+   "id": "dining_table",
+   "file": "template/models/dining_table.glb",
+   "title": "Dining Table",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.9,
+    "y": 0.766,
+    "z": 1.188
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "leg_5",
+    "leg_4",
+    "leg_3",
+    "leg_2",
+    "table_top_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 5,
+   "triangle_count": 60,
+   "bytes": 10248,
+   "sha256": "fd0cc7983a60780d7c2d1f34f79af486ccb64574e7737d04b22acf048a39f03a",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Rectangular wood dining table with four sturdy legs."
+  },
+  {
+   "id": "es_teh",
+   "file": "template/models/es_teh.glb",
+   "title": "Es Teh",
+   "class": "food",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.104,
+    "y": 0.262,
+    "z": 0.094
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "es_teh"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.004,
+    "z": -0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 160,
+   "bytes": 18420,
+   "sha256": "1d3e88818052926ddc7c14532a7f1882bf806138e267947059086ba38f3d5f5d",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Segelas es teh dengan es batu dan sedotan, skala meja sebenarnya."
+  },
+  {
+   "id": "fire_engine",
+   "file": "template/models/fire_engine.glb",
+   "title": "Fire Engine",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.62,
+    "y": 2.93,
+    "z": 6.16
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rear_r": {
+     "axis": "y"
+    },
+    "door_rear_l": {
+     "axis": "y"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_fl",
+    "door_rear_r",
+    "door_rear_l",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 9,
+   "triangle_count": 3516,
+   "bytes": 385996,
+   "sha256": "b9d56ef822bbb9f229c64aad1d9559bd0e7507ebe1bdb5069b31c77cc214aca8",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Fire Engine. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "fire_hydrant",
+   "file": "template/models/fire_hydrant.glb",
+   "title": "Fire Hydrant",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.39,
+    "y": 0.671,
+    "z": 0.343
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "top_nozzle_5",
+    "side_nozzle_4",
+    "cap_3",
+    "body_2",
+    "base_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.023,
+    "z": 0.0
+   },
+   "mesh_count": 5,
+   "triangle_count": 240,
+   "bytes": 29784,
+   "sha256": "a811f81ef592ce260c2fe77419ff63971f7e6f9f04a214b8a7ac8523c6155613",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Classic red hydrant with side nozzles and metal caps."
+  },
+  {
+   "id": "fire_station",
+   "file": "template/models/fire_station.glb",
+   "title": "Fire Station",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 8.4,
+    "y": 3.94,
+    "z": 6.525
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "building"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.062
+   },
+   "mesh_count": 1,
+   "triangle_count": 1248,
+   "bytes": 135840,
+   "sha256": "5687b899b1a7dfa0c38f68d2368a90cb31dfd02a314a6f1c835a52a0711324ab",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Fire Station. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "flower_bed",
+   "file": "template/models/flower_bed.glb",
+   "title": "Flower Bed",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 1.78,
+    "y": 0.636,
+    "z": 0.68
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "base",
+    "flowers"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 8344,
+   "bytes": 902904,
+   "sha256": "d3da9d53cb947b2afb3b5390d636c6356f713e5008dc180a0ef55e3479ffee21",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Low flower bed with soil, stems and colourful blossoms."
+  },
+  {
+   "id": "flower_planter",
+   "file": "template/models/flower_planter.glb",
+   "title": "Flower Planter",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 1.32,
+    "y": 0.906,
+    "z": 0.58
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "base",
+    "flowers"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 5796,
+   "bytes": 627728,
+   "sha256": "0de3ed670941f41cbe6bb3edc2e4de2fff158e66b33261a1ccee9ad1d13e2757",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Rectangular street planter with soil, stems and colourful flowers."
+  },
+  {
+   "id": "french_fries",
+   "file": "template/models/french_fries.glb",
+   "title": "French Fries",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.108,
+    "y": 0.207,
+    "z": 0.062
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "fries_box",
+    "fries"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": -0.0,
+    "z": 0.002
+   },
+   "mesh_count": 2,
+   "triangle_count": 192,
+   "bytes": 22496,
+   "sha256": "b384178a89a9fa201c8a9fbfcc6724751d14ae2f731f7208d4efe57c196a617f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Red fry carton filled with golden fries."
+  },
+  {
+   "id": "gas_pump",
+   "file": "template/models/gas_pump.glb",
+   "title": "Fuel Pump",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.465,
+    "y": 1.503,
+    "z": 0.69
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "nozzle_7",
+    "hose_6",
+    "lower_panel_5",
+    "screen_4",
+    "display_3",
+    "pump_body_2",
+    "base_1",
+    "pump_hose"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.319,
+    "z": 0.014
+   },
+   "mesh_count": 8,
+   "triangle_count": 554,
+   "bytes": 65820,
+   "sha256": "742ce5561e4b7d6d2af18fd1805a25925bbce681a9c8d02f450249a0d776efec",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Standalone fuel dispenser with screen, hose and nozzle."
+  },
+  {
+   "id": "gas_station",
+   "file": "template/models/gas_station.glb",
+   "title": "Gas Station",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 7.202,
+    "y": 3.85,
+    "z": 7.1
+   },
+   "animatable": true,
+   "rigged": {
+    "store_door_5": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "fuel_nozzle_25",
+    "pump_hose_24",
+    "pump_screen_23",
+    "pump_display_22",
+    "fuel_pump_21",
+    "fuel_nozzle_20",
+    "pump_hose_19",
+    "pump_screen_18",
+    "pump_display_17",
+    "fuel_pump_16",
+    "fuel_nozzle_15",
+    "pump_hose_14",
+    "pump_screen_13",
+    "pump_display_12",
+    "fuel_pump_11",
+    "canopy_column_10",
+    "canopy_column_9",
+    "canopy_column_8",
+    "canopy_column_7",
+    "canopy_6",
+    "store_door_5",
+    "storefront_glass_4",
+    "flat_roof_3",
+    "store_2",
+    "foundation_1",
+    "spbu_sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.001,
+    "z": 0.05
+   },
+   "mesh_count": 26,
+   "triangle_count": 1260,
+   "bytes": 154768,
+   "sha256": "ac37150e2585a2d799158bc46eb6a3b3a9ce7f8c06543cfef2dafa7c66a7297a",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Small convenience store with fuel canopy and three detailed pumps."
+  },
+  {
+   "id": "gerobak_bakso",
+   "file": "template/models/gerobak_bakso.glb",
+   "title": "Gerobak Bakso",
+   "class": "prop",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 2.28,
+    "y": 2.415,
+    "z": 1.578
+   },
+   "animatable": true,
+   "rigged": {
+    "wheel_right": {
+     "axis": "x"
+    },
+    "wheel_left": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "gerobak",
+    "wheel_right",
+    "wheel_left"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": -0.02,
+    "z": -0.189
+   },
+   "mesh_count": 3,
+   "triangle_count": 1980,
+   "bytes": 216248,
+   "sha256": "aa801c721d3f0111973b0bb73adc0c253f0e40882bae7f5e1510da308f174e31",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Gerobak bakso: panci kuah, etalase bakso, payung gerobak, papan BAKSO, roda berputar."
+  },
+  {
+   "id": "gunung",
+   "file": "template/models/gunung.glb",
+   "title": "Gunung",
+   "class": "nature",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 7.25,
+    "y": 3.045,
+    "z": 5.161
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "mountain"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": -0.075,
+    "z": -0.38
+   },
+   "mesh_count": 1,
+   "triangle_count": 864,
+   "bytes": 94404,
+   "sha256": "8f8ba9e2523a94e830924b9e9bf89a399c15e5e46249ca6d6547379ad1a454fd",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Gunung berkerucut dengan puncak salju dan pepohonan; latar jauh."
+  },
+  {
+   "id": "hospital_small",
+   "file": "template/models/hospital_small.glb",
+   "title": "Small Hospital",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 8.45,
+    "y": 4.08,
+    "z": 7.875
+   },
+   "animatable": true,
+   "rigged": {
+    "door_5": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "medical_cross_h_24",
+    "medical_cross_v_23",
+    "medical_sign_22",
+    "window_mullion_h_21",
+    "window_mullion_v_20",
+    "window_glass_19",
+    "window_frame_18",
+    "window_mullion_h_17",
+    "window_mullion_v_16",
+    "window_glass_15",
+    "window_frame_14",
+    "window_mullion_h_13",
+    "window_mullion_v_12",
+    "window_glass_11",
+    "window_frame_10",
+    "window_mullion_h_9",
+    "window_mullion_v_8",
+    "window_glass_7",
+    "window_frame_6",
+    "door_5",
+    "entrance_4",
+    "flat_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "signage_text",
+    "side_windows",
+    "hospital_cross"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.712
+   },
+   "mesh_count": 27,
+   "triangle_count": 744,
+   "bytes": 99864,
+   "sha256": "3a37837c23bf5a12cab8538afa559f36030cf3700bd8994cce8d8abf2eec70b5",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Small Hospital. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "house_suburban",
+   "file": "template/models/house_suburban.glb",
+   "title": "Suburban House",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 6.75,
+    "y": 4.915,
+    "z": 7.925
+   },
+   "animatable": true,
+   "rigged": {
+    "front_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "chimney_15",
+    "window_mullion_h_14",
+    "window_mullion_v_13",
+    "window_glass_12",
+    "window_frame_11",
+    "window_mullion_h_10",
+    "window_mullion_v_9",
+    "window_glass_8",
+    "window_frame_7",
+    "gable_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "roof_tiles",
+    "front_door",
+    "side_windows",
+    "porch"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 1.138
+   },
+   "mesh_count": 16,
+   "triangle_count": 926,
+   "bytes": 111648,
+   "sha256": "7ebe2419797a0fa69e69cbb6556d30886a0dcc2aa852f390802e56c222e3cef9",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Suburban House. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "ice_cream",
+   "file": "template/models/ice_cream.glb",
+   "title": "Ice Cream Cone",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.096,
+    "y": 0.225,
+    "z": 0.096
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "cone",
+    "scoop"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 524,
+   "bytes": 58260,
+   "sha256": "283545497b90e4d51aff6fb86beca1c59f199a79ad2f6fec0a80620df770f5ba",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Waffle cone with pink scoop, cherry and wafer stick."
+  },
+  {
+   "id": "jamur",
+   "file": "template/models/jamur.glb",
+   "title": "Jamur",
+   "class": "nature",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 0.869,
+    "y": 0.47,
+    "z": 0.507
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "mushroom",
+    "mushroom_2",
+    "mushroom_3"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.032,
+    "z": 0.049
+   },
+   "mesh_count": 3,
+   "triangle_count": 1464,
+   "bytes": 160644,
+   "sha256": "2ac41dc2d932f8ea911ec5ba3ca5fe74c4849039a6f7d75b144c3df0da8002b1",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Jamur merah berbintik putih, tiga ukuran."
+  },
+  {
+   "id": "kitchen_counter",
+   "file": "template/models/kitchen_counter.glb",
+   "title": "Kitchen Counter",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 2.232,
+    "y": 1.08,
+    "z": 0.836
+   },
+   "animatable": true,
+   "rigged": {
+    "cabinet_door_7": {
+     "axis": "y"
+    },
+    "cabinet_door_5": {
+     "axis": "y"
+    },
+    "cabinet_door_3": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "burner_15",
+    "burner_14",
+    "burner_13",
+    "burner_12",
+    "hob_11",
+    "tap_10",
+    "sink_9",
+    "countertop_2",
+    "cabinet_1",
+    "cabinet_door_7",
+    "cabinet_door_5",
+    "cabinet_door_3"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.029
+   },
+   "mesh_count": 12,
+   "triangle_count": 412,
+   "bytes": 53360,
+   "sha256": "21ba4ffd869c573762f9d2848f6071b4ecd5927851dc9c3c7915e4574666690f",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Kitchen base cabinet with counter, sink, tap and four burner hob."
+  },
+  {
+   "id": "lapak_pasar",
+   "file": "template/models/lapak_pasar.glb",
+   "title": "Lapak Pasar",
+   "class": "building",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 3.08,
+    "y": 2.436,
+    "z": 1.539
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "lapak"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.3
+   },
+   "mesh_count": 1,
+   "triangle_count": 5480,
+   "bytes": 592952,
+   "sha256": "f5e3821088b30d03012a8938f0b03aadd0fc560b8a51c81a7de8d23212eab99d",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Lapak pasar: meja dagangan, tumpukan buah/sayur, terpal garis, timbangan gantung, papan PASAR."
+  },
+  {
+   "id": "laptop",
+   "file": "template/models/laptop.glb",
+   "title": "Laptop",
+   "class": "prop",
+   "category": "electronics",
+   "scale_class": "desk-prop",
+   "size_m": {
+    "x": 0.34,
+    "y": 0.275,
+    "z": 0.272
+   },
+   "animatable": true,
+   "rigged": {
+    "lid": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "base",
+    "lid"
+   ],
+   "night": false,
+   "place_y_m": 0.75,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.016
+   },
+   "mesh_count": 2,
+   "triangle_count": 396,
+   "bytes": 44448,
+   "sha256": "683f7dd6c158880f7733c5eff63e4a8dc8fc7474645bec18f6fcd21f8a3e453d",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Open laptop with keyboard, touchpad and blue screen."
+  },
+  {
+   "id": "locker",
+   "file": "template/models/locker.glb",
+   "title": "School Lockers",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.339,
+    "y": 1.805,
+    "z": 0.537
+   },
+   "animatable": true,
+   "rigged": {
+    "locker_door_14": {
+     "axis": "y"
+    },
+    "locker_door_8": {
+     "axis": "y"
+    },
+    "locker_door_2": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "locker_body_13",
+    "locker_body_7",
+    "locker_body_1",
+    "locker_door_14",
+    "locker_door_8",
+    "locker_door_2"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.04
+   },
+   "mesh_count": 6,
+   "triangle_count": 216,
+   "bytes": 27972,
+   "sha256": "ade40092d26cfc8a73d4710d3b122070dff3751fdfb0e2ee8fb0f45061c7ba90",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Three connected blue metal lockers with doors, vents and handles."
+  },
+  {
+   "id": "mailbox",
+   "file": "template/models/mailbox.glb",
+   "title": "Mailbox",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.564,
+    "y": 1.125,
+    "z": 0.42
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "base_5",
+    "flag_4",
+    "slot_3",
+    "box_2",
+    "post_1",
+    "mailbox_sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.027,
+    "z": 0.036
+   },
+   "mesh_count": 6,
+   "triangle_count": 420,
+   "bytes": 49904,
+   "sha256": "8626343de92a89ff9877bee8af0c18513ea6a1f52bc0a2d09989419ea5e2904e",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Blue street mailbox with letter slot and red flag."
+  },
+  {
+   "id": "makanan_mie",
+   "file": "template/models/makanan_mie.glb",
+   "title": "Mie Goreng",
+   "class": "food",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.29,
+    "y": 0.245,
+    "z": 0.205
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "mie"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.04,
+    "z": -0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 516,
+   "bytes": 56860,
+   "sha256": "eb8b87617acd460ade7885891fa13cc4ef89af929e6c1b8e90e2009ac3120758",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Semangkuk mie dengan sumpit, skala meja sebenarnya."
+  },
+  {
+   "id": "makanan_nasi",
+   "file": "template/models/makanan_nasi.glb",
+   "title": "Nasi Piring",
+   "class": "food",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.28,
+    "y": 0.105,
+    "z": 0.28
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "nasi"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 380,
+   "bytes": 42116,
+   "sha256": "f7c7e126a9533349bb533db9ab57f93901e36d7b9ce5783440aad9ef64520e46",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Sepiring nasi dengan lauk, skala meja sebenarnya."
+  },
+  {
+   "id": "makanan_sate",
+   "file": "template/models/makanan_sate.glb",
+   "title": "Sate",
+   "class": "food",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.3,
+    "y": 0.067,
+    "z": 0.3
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "sate"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 462,
+   "bytes": 50944,
+   "sha256": "b2a34cbeb052c5015cfa40c2b7bdfa8efdd1a7c4c71c429e41a427dede111aa1",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Lima tusuk sate dengan saus kacang, skala meja sebenarnya."
+  },
+  {
+   "id": "meja_kelas",
+   "file": "template/models/meja_kelas.glb",
+   "title": "Meja Kelas",
+   "class": "furniture",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 0.68,
+    "y": 0.935,
+    "z": 1.085
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "desk",
+    "chair"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.302
+   },
+   "mesh_count": 2,
+   "triangle_count": 192,
+   "bytes": 22444,
+   "sha256": "67412ed2f310eefbcc54356dcf75e12c436b639e61a13b8f5b9c6671ca1a2cf4",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Meja + kursi kelas dengan buku."
+  },
+  {
+   "id": "motor_ojek",
+   "file": "template/models/motor_ojek.glb",
+   "title": "Motor Ojek",
+   "class": "vehicle-light",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.415,
+    "z": 2.57
+   },
+   "animatable": true,
+   "rigged": {
+    "handlebar": {
+     "axis": "y"
+    },
+    "wheel_front": {
+     "axis": "x"
+    },
+    "wheel_rear": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "handlebar",
+    "wheel_front",
+    "wheel_rear"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 4,
+   "triangle_count": 1088,
+   "bytes": 120556,
+   "sha256": "16c6910a8f973bc7c1da633fca2d54af38b0c062a3154cc397e6fd8b553882c2",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Motor ojek dengan box pengiriman hijau bertuliskan OJEK; roda/handlebar berputar."
+  },
+  {
+   "id": "motorcycle",
+   "file": "template/models/motorcycle.glb",
+   "title": "Motorcycle",
+   "class": "vehicle-light",
+   "category": "vehicles",
+   "scale_class": "vehicle-true",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.415,
+    "z": 2.57
+   },
+   "animatable": true,
+   "rigged": {
+    "handlebar": {
+     "axis": "y"
+    },
+    "wheel_front": {
+     "axis": "x"
+    },
+    "wheel_rear": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "handlebar",
+    "wheel_front",
+    "wheel_rear"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 4,
+   "triangle_count": 656,
+   "bytes": 73916,
+   "sha256": "b067351a00ca8bbfaf071d98eecf619ee13a03d4ae66ce8f29e797134cdd4564",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Motorcycle, detailed static Roblox-style vehicle; front faces +Z."
+  },
+  {
+   "id": "musholla",
+   "file": "template/models/musholla.glb",
+   "title": "Musholla",
+   "class": "building",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 4.6,
+    "y": 4.67,
+    "z": 4.86
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "musholla"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.28
+   },
+   "mesh_count": 1,
+   "triangle_count": 1606,
+   "bytes": 174528,
+   "sha256": "f32e69392fe3a76054aa5697a8b3c90396a8bbe80c40b914ab89654100af040f",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Musholla kecil: kubah hijau, teras, papan MUSHOLLA."
+  },
+  {
+   "id": "newspaper_box",
+   "file": "template/models/newspaper_box.glb",
+   "title": "Newspaper Vending Box",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.896,
+    "y": 0.96,
+    "z": 0.672
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "paper_stack_5",
+    "coin_slot_4",
+    "roof_3",
+    "glass_2",
+    "base_1",
+    "news_sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.022,
+    "z": 0.048
+   },
+   "mesh_count": 6,
+   "triangle_count": 672,
+   "bytes": 77132,
+   "sha256": "4db97addd2b09599cf24bd28808ff20eab6d299b8363a1318158f9393cc12dc6",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Small street newspaper vending box with front window and top lid."
+  },
+  {
+   "id": "npc_builder",
+   "file": "template/models/npc_builder.glb",
+   "title": "Construction Worker NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.895,
+    "z": 0.592
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.0
+   },
+   "mesh_count": 6,
+   "triangle_count": 512,
+   "bytes": 59752,
+   "sha256": "efc59404c17ff9fdcb42d6cddec3b5facf1fb1a3720a77b19c83ad3b99fc29f1",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_civilian",
+   "file": "template/models/npc_civilian.glb",
+   "title": "Civilian NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.877,
+    "z": 0.442
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.009
+   },
+   "mesh_count": 6,
+   "triangle_count": 336,
+   "bytes": 40692,
+   "sha256": "0971068150801833511bd0e1a88c127369fa0f1e89db8ad8ef655ea7e7bcf876",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_doctor",
+   "file": "template/models/npc_doctor.glb",
+   "title": "Doctor NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.914,
+    "z": 0.497
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.018
+   },
+   "mesh_count": 6,
+   "triangle_count": 460,
+   "bytes": 54108,
+   "sha256": "2bd783f13414b3aaa61810bf4808ee47714672e603a4f262ab015164a4f59ab7",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_firefighter",
+   "file": "template/models/npc_firefighter.glb",
+   "title": "Firefighter NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.914,
+    "z": 0.646
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.028
+   },
+   "mesh_count": 6,
+   "triangle_count": 500,
+   "bytes": 58424,
+   "sha256": "2430466d2144950eb6bbd7797d16fa43bdc643281a3811fc2feb9ec869c2edd5",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_ojek",
+   "file": "template/models/npc_ojek.glb",
+   "title": "Ojek NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.817,
+    "z": 0.607
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.055
+   },
+   "mesh_count": 6,
+   "triangle_count": 756,
+   "bytes": 86092,
+   "sha256": "edad138c90e12b589520849421d5ea811755882a98dd6a2c5a914bc98ee80e76",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC ojek jaket hijau; kepala/lengan/kaki bisa dianimasikan, wajah terbaca."
+  },
+  {
+   "id": "npc_pedagang",
+   "file": "template/models/npc_pedagang.glb",
+   "title": "Pedagang NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.845,
+    "z": 0.478
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 6,
+   "triangle_count": 324,
+   "bytes": 39404,
+   "sha256": "0feca5542daa250b761474d629a1e5d7d16694296a84414916e365a780e9668b",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC pedagang berpeci; kepala/lengan/kaki bisa dianimasikan."
+  },
+  {
+   "id": "npc_police",
+   "file": "template/models/npc_police.glb",
+   "title": "Police Officer NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.822,
+    "z": 0.607
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.055
+   },
+   "mesh_count": 6,
+   "triangle_count": 348,
+   "bytes": 42012,
+   "sha256": "ee34caa16c1b748d999c8575cbee7ee04b70550e278b71cf19f430e308522832",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_satpam",
+   "file": "template/models/npc_satpam.glb",
+   "title": "Satpam NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.822,
+    "z": 0.607
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.055
+   },
+   "mesh_count": 6,
+   "triangle_count": 336,
+   "bytes": 40716,
+   "sha256": "837aab7344002dcb62727a5ae99a7734a8be53db3ee1b04f97e71b78fcbcb365",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC satpam kemeja putih topi; kepala/lengan/kaki bisa dianimasikan."
+  },
+  {
+   "id": "npc_shopkeeper",
+   "file": "template/models/npc_shopkeeper.glb",
+   "title": "Shopkeeper NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.785,
+    "z": 0.474
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.007
+   },
+   "mesh_count": 6,
+   "triangle_count": 336,
+   "bytes": 40744,
+   "sha256": "ebdfc35b2dcf323a1750ec15e3ebb7dd580a5d15ca0566a988b39060a1d9b1a7",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "npc_siswa",
+   "file": "template/models/npc_siswa.glb",
+   "title": "Siswa NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.785,
+    "z": 0.589
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.064
+   },
+   "mesh_count": 6,
+   "triangle_count": 300,
+   "bytes": 36828,
+   "sha256": "9d643c18f371a71d9fe780f89b99b82ebb3bf133f8ab0a69f8b85a96f6a38d39",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC siswa seragam merah-putih + ransel; kepala/lengan/kaki bisa dianimasikan."
+  },
+  {
+   "id": "npc_student",
+   "file": "template/models/npc_student.glb",
+   "title": "Student NPC",
+   "class": "character",
+   "category": "characters",
+   "scale_class": "character",
+   "size_m": {
+    "x": 0.92,
+    "y": 1.785,
+    "z": 0.589
+   },
+   "animatable": true,
+   "rigged": {
+    "right_leg": {
+     "axis": "x"
+    },
+    "left_leg": {
+     "axis": "x"
+    },
+    "right_arm": {
+     "axis": "x"
+    },
+    "left_arm": {
+     "axis": "x"
+    },
+    "head": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "right_leg",
+    "left_leg",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "head"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.064
+   },
+   "mesh_count": 6,
+   "triangle_count": 312,
+   "bytes": 38124,
+   "sha256": "d14080c5f7b807022230c265e3a9aa26e9d7cc373db525bac1812ec2fbdbde2c",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi."
+  },
+  {
+   "id": "oak_tree",
+   "file": "template/models/oak_tree.glb",
+   "title": "Oak Tree",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 3.22,
+    "y": 4.75,
+    "z": 2.73
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "leaf_cluster_6",
+    "leaf_cluster_5",
+    "leaf_cluster_4",
+    "leaf_cluster_3",
+    "leaf_cluster_2",
+    "trunk_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.03,
+    "z": 0.115
+   },
+   "mesh_count": 6,
+   "triangle_count": 1640,
+   "bytes": 181744,
+   "sha256": "3e6b1a83d426f20a0856f5556d7c0f81f051c13af3c685828d8bbfaa4c9c8047",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Stylized broadleaf low-poly tree with trunk and clustered canopy."
+  },
+  {
+   "id": "office_desk",
+   "file": "template/models/office_desk.glb",
+   "title": "Office Desk",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.9,
+    "y": 0.772,
+    "z": 0.902
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "drawer_handle_7",
+    "drawer_6",
+    "leg_5",
+    "leg_4",
+    "leg_3",
+    "leg_2",
+    "top_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 84,
+   "bytes": 14268,
+   "sha256": "7b7a8721b0f96b7b4c7fd3eb7a562d0bb7cb87ec042d9c643b862fcb22b5556d",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Office desk with drawer and four legs."
+  },
+  {
+   "id": "pagar_kebun",
+   "file": "template/models/pagar_kebun.glb",
+   "title": "Pagar Kebun",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 3.17,
+    "y": 0.97,
+    "z": 0.17
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "fence"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 192,
+   "bytes": 21780,
+   "sha256": "12813f964584eac006bcaf23371fadc4efc6dd27aa04ccd5f81e29bc332ca0de",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Pagar kayu kebun."
+  },
+  {
+   "id": "palm_tree",
+   "file": "template/models/palm_tree.glb",
+   "title": "Palm Tree",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 3.523,
+    "y": 3.633,
+    "z": 3.59
+   },
+   "animatable": true,
+   "rigged": {
+    "frond_0": {
+     "axis": "z"
+    },
+    "frond_1": {
+     "axis": "z"
+    },
+    "frond_2": {
+     "axis": "z"
+    },
+    "frond_3": {
+     "axis": "z"
+    },
+    "frond_4": {
+     "axis": "z"
+    },
+    "frond_5": {
+     "axis": "z"
+    },
+    "frond_6": {
+     "axis": "z"
+    },
+    "frond_7": {
+     "axis": "z"
+    },
+    "frond_8": {
+     "axis": "z"
+    }
+   },
+   "parts": [
+    "trunk",
+    "frond_0",
+    "frond_1",
+    "frond_2",
+    "frond_3",
+    "frond_4",
+    "frond_5",
+    "frond_6",
+    "frond_7",
+    "frond_8",
+    "coconuts"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.623,
+    "z": 0.0
+   },
+   "mesh_count": 11,
+   "triangle_count": 2610,
+   "bytes": 290100,
+   "sha256": "469a0eead30eb5082fdd4f2fa682d745730173351337f4d00468953741bb47a7",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Tropical palm tree with segmented trunk and radial fronds."
+  },
+  {
+   "id": "papan_tulis",
+   "file": "template/models/papan_tulis.glb",
+   "title": "Papan Tulis",
+   "class": "furniture",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 2.42,
+    "y": 2.145,
+    "z": 0.195
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "board"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.033
+   },
+   "mesh_count": 1,
+   "triangle_count": 732,
+   "bytes": 80136,
+   "sha256": "b6e54f3744304ef6af2035f945822d51cac27506a0087a8f500e9d95b9639a15",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Papan tulis hijau ABC 123 dengan kapur."
+  },
+  {
+   "id": "park_bench",
+   "file": "template/models/park_bench.glb",
+   "title": "Park Bench",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.567,
+    "y": 1.216,
+    "z": 0.846
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "back_support_11",
+    "leg_10",
+    "back_support_9",
+    "leg_8",
+    "back_slat_7",
+    "back_slat_6",
+    "back_slat_5",
+    "seat_slat_4",
+    "seat_slat_3",
+    "seat_slat_2",
+    "seat_slat_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.043
+   },
+   "mesh_count": 11,
+   "triangle_count": 132,
+   "bytes": 22396,
+   "sha256": "6f412354a71738875c9c4a3183e16506815008db20fa5c217cfea41b4c9d9818",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Wooden slatted bench with dark metal supports."
+  },
+  {
+   "id": "parking_meter",
+   "file": "template/models/parking_meter.glb",
+   "title": "Parking Meter",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.317,
+    "y": 1.294,
+    "z": 0.264
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "base_7",
+    "coin_slot_6",
+    "button_5",
+    "display_glass_4",
+    "display_3",
+    "meter_body_2",
+    "post_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 192,
+   "bytes": 26100,
+   "sha256": "2180c10fc2246a46e7ac3499c19aea4f1057f537a5896e01bb27105dbc96ebf4",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Sidewalk parking meter with digital display, button and coin slot."
+  },
+  {
+   "id": "payung",
+   "file": "template/models/payung.glb",
+   "title": "Payung",
+   "class": "prop",
+   "category": "props",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.407,
+    "y": 1.433,
+    "z": 1.41
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "canopy",
+    "shaft"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.003,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 1004,
+   "bytes": 110244,
+   "sha256": "d8ff4d44784af33212d095fb42a4991398c7a81f5d58492746982d5175b60a30",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Payung tangan; canopy dan shaft terpisah."
+  },
+  {
+   "id": "payung_pantai",
+   "file": "template/models/payung_pantai.glb",
+   "title": "Payung Pantai",
+   "class": "nature",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 2.299,
+    "y": 2.233,
+    "z": 2.304
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "umbrella",
+    "canopy"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.205,
+    "z": 0.0
+   },
+   "mesh_count": 2,
+   "triangle_count": 904,
+   "bytes": 99428,
+   "sha256": "c287c7c7f570d5779bd1dd6dded85d143c64c9a0fae0429de6850fc4a26ce535",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Payung pantai besar."
+  },
+  {
+   "id": "perahu",
+   "file": "template/models/perahu.glb",
+   "title": "Perahu",
+   "class": "vehicle-light",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 2.735,
+    "y": 2.755,
+    "z": 4.155
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "perahu"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.003,
+    "z": 0.052
+   },
+   "mesh_count": 1,
+   "triangle_count": 340,
+   "bytes": 37832,
+   "sha256": "0d7eafcb30cc313d13fb772a37dab467c27d76d559f8555b76b2a665613ecf3e",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Perahu nelayan bercadik dengan layar."
+  },
+  {
+   "id": "pickup_truck",
+   "file": "template/models/pickup_truck.glb",
+   "title": "Pickup Truck",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.32,
+    "y": 1.91,
+    "z": 5.04
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_fl",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 1268,
+   "bytes": 142044,
+   "sha256": "1fd2132c6b54dc3ca9fcdba4fd128d787e877d3211d8791d6b989ff18b309a2f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Pickup Truck. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "picnic_table",
+   "file": "template/models/picnic_table.glb",
+   "title": "Picnic Table",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 2.024,
+    "y": 1.049,
+    "z": 1.877
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "bench_seat_7",
+    "bench_seat_6",
+    "leg_5",
+    "bench_seat_4",
+    "bench_seat_3",
+    "leg_2",
+    "table_top_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 84,
+   "bytes": 14196,
+   "sha256": "63917dbdad288d5451f10ab4901549db948651557772bf95d4430dfe3c948f90",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Outdoor wooden picnic table with two attached benches."
+  },
+  {
+   "id": "pine_tree",
+   "file": "template/models/pine_tree.glb",
+   "title": "Pine Tree",
+   "class": "prop",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 2.1,
+    "y": 5.055,
+    "z": 2.1
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "leaf_cluster_8",
+    "leaf_cluster_7",
+    "leaf_cluster_6",
+    "pine_layer_5",
+    "pine_layer_4",
+    "pine_layer_3",
+    "pine_layer_2",
+    "trunk_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 8,
+   "triangle_count": 1104,
+   "bytes": 125296,
+   "sha256": "ca0928de3af0a9ce51f44ad5334621c82e146b2d01168574e75903557761ab19",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Layered evergreen pine with trunk and tiered foliage."
+  },
+  {
+   "id": "pizza_box",
+   "file": "template/models/pizza_box.glb",
+   "title": "Pizza Box",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.416,
+    "y": 0.398,
+    "z": 0.476
+   },
+   "animatable": true,
+   "rigged": {
+    "lid": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "box_base",
+    "pizza",
+    "lid"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.058
+   },
+   "mesh_count": 3,
+   "triangle_count": 1012,
+   "bytes": 111676,
+   "sha256": "6d10b47157928ca98545b76d52672a3fa819628763a906b11a7308315e615a95",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Square pizza box with a detailed pepperoni pizza insert."
+  },
+  {
+   "id": "playground_slide",
+   "file": "template/models/playground_slide.glb",
+   "title": "Playground Slide",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.02,
+    "y": 2.28,
+    "z": 3.205
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "ladder_rung_14",
+    "ladder_rung_13",
+    "ladder_rung_12",
+    "ladder_rung_11",
+    "ladder_side_10",
+    "ladder_side_9",
+    "slide_right_rail_8",
+    "slide_left_rail_7",
+    "slide_surface_6",
+    "side_rail_5",
+    "support_4",
+    "side_rail_3",
+    "support_2",
+    "platform_1",
+    "slide_rails"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.623
+   },
+   "mesh_count": 15,
+   "triangle_count": 352,
+   "bytes": 48972,
+   "sha256": "75c089fa44fa681d19d59b798a40338f77dcc6a8f07d6177d12115a8dfacea05",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Colourful playground platform, ladder, rails and sloped slide."
+  },
+  {
+   "id": "pohon_kelapa",
+   "file": "template/models/pohon_kelapa.glb",
+   "title": "Pohon Kelapa",
+   "class": "nature",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 4.157,
+    "y": 4.287,
+    "z": 4.237
+   },
+   "animatable": true,
+   "rigged": {
+    "frond_0": {
+     "axis": "z"
+    },
+    "frond_1": {
+     "axis": "z"
+    },
+    "frond_2": {
+     "axis": "z"
+    },
+    "frond_3": {
+     "axis": "z"
+    },
+    "frond_4": {
+     "axis": "z"
+    },
+    "frond_5": {
+     "axis": "z"
+    },
+    "frond_6": {
+     "axis": "z"
+    },
+    "frond_7": {
+     "axis": "z"
+    },
+    "frond_8": {
+     "axis": "z"
+    }
+   },
+   "parts": [
+    "trunk",
+    "frond_0",
+    "frond_1",
+    "frond_2",
+    "frond_3",
+    "frond_4",
+    "frond_5",
+    "frond_6",
+    "frond_7",
+    "frond_8",
+    "coconuts"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.735,
+    "z": 0.0
+   },
+   "mesh_count": 11,
+   "triangle_count": 2610,
+   "bytes": 290108,
+   "sha256": "cc51bc4f8eba39cc8c3384dbc77a96c92d37eea6a101d33d4ee8896a9f574f4b",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Pohon kelapa: batang melengkung, pelepah menjuntai (frond_* bisa bergoyang), buah kelapa."
+  },
+  {
+   "id": "police_cruiser",
+   "file": "template/models/police_cruiser.glb",
+   "title": "Police Cruiser",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.27,
+    "y": 1.95,
+    "z": 4.475
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_rr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rl": {
+     "axis": "y"
+    },
+    "steering_wheel": {
+     "axis": "x"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_rr",
+    "door_fl",
+    "door_rl",
+    "steering_wheel",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.017
+   },
+   "mesh_count": 10,
+   "triangle_count": 3980,
+   "bytes": 437000,
+   "sha256": "bd82360fb7580c1b61f0985f91f96bfb77299f4a4be6bee6d77a6c0116bad77c",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Police Cruiser. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "police_station",
+   "file": "template/models/police_station.glb",
+   "title": "Police Station",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 8.4,
+    "y": 4.6,
+    "z": 6.67
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "building"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.01
+   },
+   "mesh_count": 1,
+   "triangle_count": 916,
+   "bytes": 99976,
+   "sha256": "cbb03b5dc4e471fba3eb0e0d74f076632e549f9efa94f50a420ea45c2463dbd3",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Police Station. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "rak_toko",
+   "file": "template/models/rak_toko.glb",
+   "title": "Rak Toko",
+   "class": "furniture",
+   "category": "retail",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.97,
+    "y": 2.065,
+    "z": 0.59
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "shelf"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.025
+   },
+   "mesh_count": 1,
+   "triangle_count": 2220,
+   "bytes": 240844,
+   "sha256": "13cbe123d5b8353798fd7e82a868197a7fd8ba8fea5ccdb4ccc16bf37f85c5dd",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Rak toko dengan botol dan kotak produk, papan TOKO."
+  },
+  {
+   "id": "recycling_station",
+   "file": "template/models/recycling_station.glb",
+   "title": "Dual Recycling Bins",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.573,
+    "y": 1.033,
+    "z": 0.68
+   },
+   "animatable": true,
+   "rigged": {
+    "bin_lid_6": {
+     "axis": "x"
+    },
+    "bin_lid_2": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "slot_8",
+    "label_panel_7",
+    "bin_lid_6",
+    "bin_body_5",
+    "slot_4",
+    "label_panel_3",
+    "bin_lid_2",
+    "bin_body_1",
+    "recycle_sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.047,
+    "z": 0.017
+   },
+   "mesh_count": 9,
+   "triangle_count": 1176,
+   "bytes": 133656,
+   "sha256": "5d45189507ebd869b28146ad6205dbebcbcd7c65704ead252c9e11b9729baf34",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Two colour-coded recycling and waste bins in one station."
+  },
+  {
+   "id": "refrigerator",
+   "file": "template/models/refrigerator.glb",
+   "title": "Refrigerator",
+   "class": "prop",
+   "category": "appliances",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.14,
+    "y": 1.89,
+    "z": 0.845
+   },
+   "animatable": true,
+   "rigged": {
+    "main_door": {
+     "axis": "y"
+    },
+    "freezer_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "cabinet_1",
+    "main_door",
+    "freezer_door"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.052
+   },
+   "mesh_count": 3,
+   "triangle_count": 60,
+   "bytes": 8952,
+   "sha256": "a348a5c26b15deaa274ab90740882da3bd92900b74b5f01ac240385906a5c434",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Two-door home refrigerator with separated freezer and door handles."
+  },
+  {
+   "id": "restaurant",
+   "file": "template/models/restaurant.glb",
+   "title": "Family Restaurant",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 7.85,
+    "y": 5.215,
+    "z": 7.219
+   },
+   "animatable": true,
+   "rigged": {
+    "front_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "shop_sign_23",
+    "awning_stripe_22",
+    "awning_stripe_21",
+    "awning_stripe_20",
+    "awning_stripe_19",
+    "awning_stripe_18",
+    "awning_stripe_17",
+    "awning_16",
+    "chimney_15",
+    "window_mullion_h_14",
+    "window_mullion_v_13",
+    "window_glass_12",
+    "window_frame_11",
+    "window_mullion_h_10",
+    "window_mullion_v_9",
+    "window_glass_8",
+    "window_frame_7",
+    "gable_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "roof_tiles",
+    "front_door",
+    "side_windows",
+    "signage_text",
+    "resto_props"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.434
+   },
+   "mesh_count": 25,
+   "triangle_count": 2030,
+   "bytes": 237188,
+   "sha256": "3e699c2680898f8d744b85b7b97a095283c776d41b392a0dcc378234d635e56a",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Family Restaurant. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "road_cone",
+   "file": "template/models/road_cone.glb",
+   "title": "Road Cone",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.36,
+    "y": 0.5,
+    "z": 0.36
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "cone"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 180,
+   "bytes": 20476,
+   "sha256": "8399d7e6a435bb31051f3f2839943dcae52406ea1b1162316d8481b339789209",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Orange traffic cone with reflective white band."
+  },
+  {
+   "id": "rumah_kampung",
+   "file": "template/models/rumah_kampung.glb",
+   "title": "Rumah Kampung",
+   "class": "building",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 4.5,
+    "y": 3.725,
+    "z": 4.725
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "rumah"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.263
+   },
+   "mesh_count": 1,
+   "triangle_count": 472,
+   "bytes": 52056,
+   "sha256": "00d77a3e13eb779254c54754a3a155e435a282ccdcb325b5b1977990ab69a689",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Rumah kampung: atap genteng, teras dengan bangku dan pot tanaman."
+  },
+  {
+   "id": "sawah",
+   "file": "template/models/sawah.glb",
+   "title": "Sawah",
+   "class": "nature",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 4.4,
+    "y": 1.86,
+    "z": 3.4
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "sawah"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 2896,
+   "bytes": 313812,
+   "sha256": "c1c74e220d940cf7af627dc941e9444538677ebd0f51f28d652942de909eb3ec",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Petak sawah berair dengan bibit padi dan orang-orangan sawah."
+  },
+  {
+   "id": "school_small",
+   "file": "template/models/school_small.glb",
+   "title": "Small School",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 8.88,
+    "y": 4.8,
+    "z": 7.01
+   },
+   "animatable": true,
+   "rigged": {
+    "double_door_5": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "school_sign_38",
+    "window_mullion_h_37",
+    "window_mullion_v_36",
+    "window_glass_35",
+    "window_frame_34",
+    "window_mullion_h_33",
+    "window_mullion_v_32",
+    "window_glass_31",
+    "window_frame_30",
+    "window_mullion_h_29",
+    "window_mullion_v_28",
+    "window_glass_27",
+    "window_frame_26",
+    "window_mullion_h_25",
+    "window_mullion_v_24",
+    "window_glass_23",
+    "window_frame_22",
+    "window_mullion_h_21",
+    "window_mullion_v_20",
+    "window_glass_19",
+    "window_frame_18",
+    "window_mullion_h_17",
+    "window_mullion_v_16",
+    "window_glass_15",
+    "window_frame_14",
+    "window_mullion_h_13",
+    "window_mullion_v_12",
+    "window_glass_11",
+    "window_frame_10",
+    "window_mullion_h_9",
+    "window_mullion_v_8",
+    "window_glass_7",
+    "window_frame_6",
+    "double_door_5",
+    "entrance_portal_4",
+    "flat_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "signage_text",
+    "side_windows",
+    "flag"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.115,
+    "z": 0.13
+   },
+   "mesh_count": 41,
+   "triangle_count": 1396,
+   "bytes": 180400,
+   "sha256": "8e2be23730dcd8763e53b262ee1021c64011706986e5878ace2d54e80c36f6e0",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Small School. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "shop_corner",
+   "file": "template/models/shop_corner.glb",
+   "title": "Corner Shop",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 7.26,
+    "y": 5.015,
+    "z": 6.795
+   },
+   "animatable": true,
+   "rigged": {
+    "front_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "shop_sign_23",
+    "awning_stripe_22",
+    "awning_stripe_21",
+    "awning_stripe_20",
+    "awning_stripe_19",
+    "awning_stripe_18",
+    "awning_stripe_17",
+    "awning_16",
+    "chimney_15",
+    "window_mullion_h_14",
+    "window_mullion_v_13",
+    "window_glass_12",
+    "window_frame_11",
+    "window_mullion_h_10",
+    "window_mullion_v_9",
+    "window_glass_8",
+    "window_frame_7",
+    "gable_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "roof_tiles",
+    "front_door",
+    "side_windows",
+    "signage_text",
+    "shop_props"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.423
+   },
+   "mesh_count": 25,
+   "triangle_count": 1114,
+   "bytes": 138376,
+   "sha256": "e71f496060d4f54c3e6d41c4cc09b96cdc91e879bf5524144934dc17f579f7f5",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Corner Shop. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "shopping_cart",
+   "file": "template/models/shopping_cart.glb",
+   "title": "Shopping Cart",
+   "class": "prop",
+   "category": "retail",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 0.715,
+    "y": 1.048,
+    "z": 1.093
+   },
+   "animatable": true,
+   "rigged": {
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "basket",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.061
+   },
+   "mesh_count": 5,
+   "triangle_count": 1204,
+   "bytes": 133732,
+   "sha256": "c0f84a99114c63b7096fc4610eca82e507984ce24ef3b1387efa16a8211ddd3f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Metal supermarket trolley with basket grid, handle and wheels."
+  },
+  {
+   "id": "smartphone",
+   "file": "template/models/smartphone.glb",
+   "title": "Smartphone",
+   "class": "prop",
+   "category": "electronics",
+   "scale_class": "hand-prop",
+   "size_m": {
+    "x": 0.078,
+    "y": 0.156,
+    "z": 0.015
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "phone"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.003
+   },
+   "mesh_count": 1,
+   "triangle_count": 108,
+   "bytes": 12716,
+   "sha256": "8306f5475280c4c273142aebdfaf5855bc5146a79fedde0cd15b6699f8e18187",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Modern smartphone with glass display, camera and home button."
+  },
+  {
+   "id": "soda_cup",
+   "file": "template/models/soda_cup.glb",
+   "title": "Soda Cup",
+   "class": "prop",
+   "category": "food",
+   "scale_class": "food-true",
+   "size_m": {
+    "x": 0.125,
+    "y": 0.262,
+    "z": 0.094
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "cup"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.015,
+    "z": -0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 196,
+   "bytes": 22300,
+   "sha256": "1914b6af0b681e3baa361dd9dfb68bd6f244ef6be4a06745372fab62aeb1c0ee",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Red takeaway soda cup with lid and straw."
+  },
+  {
+   "id": "sofa",
+   "file": "template/models/sofa.glb",
+   "title": "Three-seat Sofa",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 2.218,
+    "y": 1.118,
+    "z": 0.88
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "arm_7",
+    "arm_6",
+    "seat_cushion_5",
+    "seat_cushion_4",
+    "seat_cushion_3",
+    "back_2",
+    "base_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 7,
+   "triangle_count": 84,
+   "bytes": 14264,
+   "sha256": "25698d4451640d52b63a9f8a65de99186127b768a1e263bb1a9d6b2aafdd87fb",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Blocky upholstered sofa with cushions, back and armrests."
+  },
+  {
+   "id": "street_lamp",
+   "file": "template/models/street_lamp.glb",
+   "title": "Street Lamp",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.665,
+    "y": 4.104,
+    "z": 1.52
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "light_panel_5",
+    "lamp_housing_4",
+    "arm_3",
+    "pole_2",
+    "base_1"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.428
+   },
+   "mesh_count": 5,
+   "triangle_count": 168,
+   "bytes": 22040,
+   "sha256": "dff93c4b77c6436fee79bf0744210c48f759198ee7d9071ee99cece334ee3c4b",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "A tall street lamp with base, curved arm and warm lamp panel."
+  },
+  {
+   "id": "street_sign",
+   "file": "template/models/street_sign.glb",
+   "title": "Street Direction Sign",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.845,
+    "y": 2.52,
+    "z": 0.32
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "sign"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.117,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 1452,
+   "bytes": 157892,
+   "sha256": "4fc917e88508ed803bc4ffcda477d9692e0d524fcf148124eb7b7d7fda88560f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Blue directional road sign on a metal post."
+  },
+  {
+   "id": "suitcase",
+   "file": "template/models/suitcase.glb",
+   "title": "Travel Suitcase",
+   "class": "prop",
+   "category": "props",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.46,
+    "y": 0.942,
+    "z": 0.22
+   },
+   "animatable": true,
+   "rigged": {
+    "wheel_right": {
+     "axis": "x"
+    },
+    "wheel_left": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "case",
+    "wheel_right",
+    "wheel_left"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.01
+   },
+   "mesh_count": 3,
+   "triangle_count": 468,
+   "bytes": 52920,
+   "sha256": "b07f3cab06effa0f475dff11b7293bda0bc360e08f37a3fa0e87d3d0ade33ab1",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Rolling suitcase with contrasting front panel, handle and wheels."
+  },
+  {
+   "id": "tablet",
+   "file": "template/models/tablet.glb",
+   "title": "Tablet Device",
+   "class": "prop",
+   "category": "electronics",
+   "scale_class": "hand-prop",
+   "size_m": {
+    "x": 0.17,
+    "y": 0.24,
+    "z": 0.018
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "tablet"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.003
+   },
+   "mesh_count": 1,
+   "triangle_count": 48,
+   "bytes": 6232,
+   "sha256": "4f24370179589b3524d096501eb3e9700f7610d88033cb41410d72c0ed0fc8b3",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Handheld tablet with glass display and camera."
+  },
+  {
+   "id": "tanaman_kebun",
+   "file": "template/models/tanaman_kebun.glb",
+   "title": "Tanaman Kebun",
+   "class": "nature",
+   "category": "nature",
+   "scale_class": "nature",
+   "size_m": {
+    "x": 1.5,
+    "y": 0.735,
+    "z": 0.9
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "crop"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 1,
+   "triangle_count": 5508,
+   "bytes": 595948,
+   "sha256": "7ffc5b519756b7a735cb296db96b02c208433f721a5afca52651598d0d717bc8",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Bedeng tanaman tomat."
+  },
+  {
+   "id": "taxi",
+   "file": "template/models/taxi.glb",
+   "title": "City Taxi",
+   "class": "vehicle",
+   "category": "vehicles",
+   "scale_class": "vehicle-chunky",
+   "size_m": {
+    "x": 2.27,
+    "y": 2.0,
+    "z": 4.475
+   },
+   "animatable": true,
+   "rigged": {
+    "door_fr": {
+     "axis": "y"
+    },
+    "door_rr": {
+     "axis": "y"
+    },
+    "door_fl": {
+     "axis": "y"
+    },
+    "door_rl": {
+     "axis": "y"
+    },
+    "steering_wheel": {
+     "axis": "x"
+    },
+    "wheel_fr": {
+     "axis": "x"
+    },
+    "wheel_fl": {
+     "axis": "x"
+    },
+    "wheel_rr": {
+     "axis": "x"
+    },
+    "wheel_rl": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "body",
+    "door_fr",
+    "door_rr",
+    "door_fl",
+    "door_rl",
+    "checker_stripe",
+    "checker_stripe_2",
+    "steering_wheel",
+    "wheel_fr",
+    "wheel_fl",
+    "wheel_rr",
+    "wheel_rl"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.017
+   },
+   "mesh_count": 12,
+   "triangle_count": 3548,
+   "bytes": 391784,
+   "sha256": "5d2c77adc4eddd36349525c8b83c010204d0ae95922071b0fd244eca012ae77f",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "City Taxi. Rebuilt detailed vehicle model; front faces +Z."
+  },
+  {
+   "id": "television",
+   "file": "template/models/television.glb",
+   "title": "Flat-screen Television",
+   "class": "prop",
+   "category": "electronics",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.32,
+    "y": 1.172,
+    "z": 0.288
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "stand_6",
+    "stand_5",
+    "status_led_4",
+    "lower_bezel_3",
+    "display_2",
+    "screen_body_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.0
+   },
+   "mesh_count": 6,
+   "triangle_count": 108,
+   "bytes": 16280,
+   "sha256": "f10ef22a23ee8db598986346079cbe58f9ec5077c7e0ba82024fd7c4f57bd136",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Flat-screen television with bezel, display and two stand feet."
+  },
+  {
+   "id": "toilet",
+   "file": "template/models/toilet.glb",
+   "title": "Toilet",
+   "class": "prop",
+   "category": "bathroom",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 0.54,
+    "y": 0.885,
+    "z": 0.7
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "toilet"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": -0.06
+   },
+   "mesh_count": 1,
+   "triangle_count": 220,
+   "bytes": 24808,
+   "sha256": "40aad16c590f4e7cc2789368b1eb2bbee8df61b0254ee8f5640bd4e8ecae527a",
+   "source": "rebuilt-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Blocky bathroom toilet with tank, seat and flush button."
+  },
+  {
+   "id": "town_hall",
+   "file": "template/models/town_hall.glb",
+   "title": "Town Hall",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 9.45,
+    "y": 7.475,
+    "z": 8.985
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "entrance_20",
+    "window_mullion_h_19",
+    "window_mullion_v_18",
+    "window_glass_17",
+    "window_frame_16",
+    "window_mullion_h_15",
+    "window_mullion_v_14",
+    "window_glass_13",
+    "window_frame_12",
+    "window_mullion_h_11",
+    "window_mullion_v_10",
+    "window_glass_9",
+    "window_frame_8",
+    "window_mullion_h_7",
+    "window_mullion_v_6",
+    "window_glass_5",
+    "window_frame_4",
+    "flat_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "town_hall_front",
+    "side_windows"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.767
+   },
+   "mesh_count": 22,
+   "triangle_count": 2378,
+   "bytes": 272792,
+   "sha256": "87f25801d982f3f6374f4c2a92dae0fc11cecf4646396c902b4ccad70c9c935b",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Town Hall. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "traffic_light",
+   "file": "template/models/traffic_light.glb",
+   "title": "Traffic Light",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.665,
+    "y": 3.092,
+    "z": 0.802
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "base_6",
+    "signal_lens_5",
+    "signal_lens_4",
+    "signal_lens_3",
+    "signal_body_2",
+    "pole_1",
+    "signal_visors"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.068
+   },
+   "mesh_count": 7,
+   "triangle_count": 300,
+   "bytes": 37728,
+   "sha256": "7d18a794292d2bde63461b38b22888bad63130b55a45e530f3e8b1922b985c66",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Three-aspect traffic signal on a weighted pole."
+  },
+  {
+   "id": "trash_bin",
+   "file": "template/models/trash_bin.glb",
+   "title": "Trash Bin",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 0.572,
+    "y": 0.786,
+    "z": 0.528
+   },
+   "animatable": true,
+   "rigged": {
+    "wheel_6": {
+     "axis": "x"
+    },
+    "wheel_5": {
+     "axis": "x"
+    },
+    "lid_2": {
+     "axis": "x"
+    }
+   },
+   "parts": [
+    "wheel_6",
+    "wheel_5",
+    "handle_4",
+    "front_panel_3",
+    "lid_2",
+    "bin_body_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.017
+   },
+   "mesh_count": 6,
+   "triangle_count": 144,
+   "bytes": 20156,
+   "sha256": "8672564b925670ce60785722444968575b9126fc6f7ef09ceacc878d21944f48",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Lidded public waste bin with recessed front panel and wheels."
+  },
+  {
+   "id": "tv_stand",
+   "file": "template/models/tv_stand.glb",
+   "title": "Television Console",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.95,
+    "y": 0.672,
+    "z": 0.695
+   },
+   "animatable": true,
+   "rigged": {
+    "door_6": {
+     "axis": "y"
+    },
+    "door_4": {
+     "axis": "y"
+    },
+    "door_2": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "top_8",
+    "knob_7",
+    "door_6",
+    "knob_5",
+    "door_4",
+    "knob_3",
+    "door_2",
+    "cabinet_1"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.016
+   },
+   "mesh_count": 8,
+   "triangle_count": 204,
+   "bytes": 27956,
+   "sha256": "e7ed2ff75c4f2fc5cbae17c22ffd67cbb30cf3766b0d58a9a4240115be09aefd",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "TV console cabinet with drawers and a flat-screen television."
+  },
+  {
+   "id": "vending_machine",
+   "file": "template/models/vending_machine.glb",
+   "title": "Vending Machine",
+   "class": "prop",
+   "category": "street",
+   "scale_class": "street-prop-true",
+   "size_m": {
+    "x": 1.146,
+    "y": 2.103,
+    "z": 0.845
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "dispense_13",
+    "coin_slot_12",
+    "product_11",
+    "product_10",
+    "product_9",
+    "product_8",
+    "product_7",
+    "product_6",
+    "product_5",
+    "product_4",
+    "product_3",
+    "display_2",
+    "cabinet_1",
+    "vending_detail"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.091
+   },
+   "mesh_count": 14,
+   "triangle_count": 1356,
+   "bytes": 156740,
+   "sha256": "92cfd959561fbce4c9f4aabb44de6ca28c1e1ede19dd6825c391e5c7293e12e0",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Red vending machine with glass display, product shelves and collection slot."
+  },
+  {
+   "id": "wardrobe",
+   "file": "template/models/wardrobe.glb",
+   "title": "Bedroom Wardrobe",
+   "class": "prop",
+   "category": "furniture",
+   "scale_class": "furniture-true",
+   "size_m": {
+    "x": 1.567,
+    "y": 2.156,
+    "z": 0.827
+   },
+   "animatable": true,
+   "rigged": {
+    "right_door": {
+     "axis": "y"
+    },
+    "left_door": {
+     "axis": "y"
+    }
+   },
+   "parts": [
+    "drawer_knob_7",
+    "drawer_6",
+    "carcass_1",
+    "right_door",
+    "left_door"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.071
+   },
+   "mesh_count": 5,
+   "triangle_count": 168,
+   "bytes": 22044,
+   "sha256": "1994f7221875ae549451b463b40ed8020d8fad48a49b05bce16a11e64af1bcdc",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Double-door wooden wardrobe with handles and lower drawer."
+  },
+  {
+   "id": "warehouse_small",
+   "file": "template/models/warehouse_small.glb",
+   "title": "Small Warehouse",
+   "class": "building",
+   "category": "buildings",
+   "scale_class": "building",
+   "size_m": {
+    "x": 9.25,
+    "y": 4.865,
+    "z": 8.325
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "window_mullion_h_18",
+    "window_mullion_v_17",
+    "window_glass_16",
+    "window_frame_15",
+    "window_mullion_h_14",
+    "window_mullion_v_13",
+    "window_glass_12",
+    "window_frame_11",
+    "door_rib_10",
+    "door_rib_9",
+    "door_rib_8",
+    "door_rib_7",
+    "door_rib_6",
+    "door_rib_5",
+    "roller_door_4",
+    "metal_roof_3",
+    "main_walls_2",
+    "foundation_1",
+    "roof_tiles",
+    "side_windows",
+    "warehouse_sign",
+    "side_windows_2"
+   ],
+   "night": true,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": 0.0,
+    "z": 0.438
+   },
+   "mesh_count": 22,
+   "triangle_count": 1446,
+   "bytes": 171876,
+   "sha256": "54e88f3e2eb101e688c9f18b559f1197286551b90bec950db08a13ad64b9aa07",
+   "source": "repaired-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Small Warehouse. Detailed low-poly Roblox-style building; entrance faces +Z."
+  },
+  {
+   "id": "warung",
+   "file": "template/models/warung.glb",
+   "title": "Warung",
+   "class": "building",
+   "category": "indonesian",
+   "scale_class": "indonesian",
+   "size_m": {
+    "x": 4.215,
+    "y": 2.995,
+    "z": 4.14
+   },
+   "animatable": false,
+   "rigged": {},
+   "parts": [
+    "warung"
+   ],
+   "night": false,
+   "place_y_m": null,
+   "origin_offset_m": {
+    "x": -0.067,
+    "z": 0.47
+   },
+   "mesh_count": 1,
+   "triangle_count": 1420,
+   "bytes": 154452,
+   "sha256": "48caf1a92a10d1eda1df1309c1b7bdbef35df6ed1961e499a1496e0d089752c9",
+   "source": "new-original-geometry",
+   "license": "Original procedural geometry created for Nbill27 Edition",
+   "describe": "Warung makan/kios Indonesia: etalase kaca, bangku, papan WARUNG, tabung gas."
+  }
+ ],
+ "procedural": {
+  "vehicles": {
+   "api": "vehicle(kind,color,opts)",
+   "kinds": [
+    "sedan",
+    "hatch",
+    "pickup",
+    "van",
+    "bus",
+    "taxi",
+    "police",
+    "icecream",
+    "truck",
+    "angkot",
+    "motor",
+    "becak"
+   ],
+   "rigged": [
+    "wheel-fl",
+    "wheel-fr",
+    "wheel-rl",
+    "wheel-rr",
+    "door (where fitted)"
+   ],
+   "driver": "d.seatIn/d.drive, driverSeat/passengerSeat/roofY, spinWheels, steer, setBrake"
+  },
+  "worlds": {
+   "api": "world({kind,theme,seed,houses,cars,lang})",
+   "kinds": [
+    "city",
+    "suburb",
+    "meadow",
+    "plaza",
+    "beach",
+    "forest",
+    "mountain",
+    "farm"
+   ],
+   "themes": [
+    "sunny",
+    "pastel",
+    "autumn",
+    "snow",
+    "night"
+   ],
+   "moods": [
+    "day",
+    "dusk",
+    "sunset",
+    "night",
+    "stars",
+    "rain",
+    "overcast"
+   ]
+  },
+  "rooms": {
+   "api": "indoor({kind,at,seed,night,lang})",
+   "kinds": [
+    "living",
+    "classroom",
+    "diner",
+    "library",
+    "bedroom",
+    "kitchen",
+    "shop"
+   ],
+   "aliases_id": {
+    "kelas": "classroom",
+    "dapur": "kitchen",
+    "toko": "shop",
+    "warung": "shop",
+    "kamar": "bedroom",
+    "ruangtamu": "living",
+    "perpustakaan": "library"
+   }
+  },
+  "traffic": {
+   "api": "trafficLight({state}) / setTrafficState(tl,state) / cycleTraffic(tl,t) / w.setTraffic / w.cycleTraffic",
+   "states": [
+    "red",
+    "yellow",
+    "green"
+   ]
+  },
+  "weather": {
+   "api": "weather(kind,opts) / particles(kind,opts)",
+   "kinds": [
+    "rain",
+    "storm",
+    "snow",
+    "none"
+   ],
+   "particles": [
+    "snow",
+    "zzz",
+    "tears",
+    "smoke",
+    "sparkle",
+    "dust",
+    "rain",
+    "hearts",
+    "stars"
+   ]
+  },
+  "characters": {
+   "api": "Classic(opts) / someone(seed,overrides)",
+   "body": [
+    "kid",
+    "teen",
+    "adult",
+    "elder",
+    "tall",
+    "sturdy"
+   ],
+   "uniforms": [
+    "ojek",
+    "satpam",
+    "school",
+    "pedagang"
+   ],
+   "top_kinds": [
+    "tee",
+    "hoodie",
+    "jacket",
+    "plaid",
+    "suit",
+    "zip",
+    "denim",
+    "vest",
+    "uniform",
+    "letter",
+    "stripes",
+    "ojek",
+    "satpam",
+    "school",
+    "pedagang",
+    "batik"
+   ],
+   "hair_styles": [
+    "swept",
+    "messy",
+    "long",
+    "bun",
+    "none",
+    "spiky",
+    "bob",
+    "ponytail",
+    "buzz",
+    "curly"
+   ],
+   "faces_count": 46,
+   "npc_faces": [
+    "smile",
+    "neutral",
+    "happy",
+    "determined",
+    "oh",
+    "worried",
+    "cute",
+    "smirk",
+    "squint",
+    "shy"
+   ],
+   "poses": [
+    "sitPose",
+    "drivePose",
+    "holdTwoPose",
+    "kneelPose",
+    "liePose",
+    "hugPose",
+    "throwPose",
+    "dancePose",
+    "wavePose",
+    "walk",
+    "run",
+    "idle"
+   ]
+  },
+  "life": {
+   "api": "life(world,{people,cars,seed,stage,carModels}) -> {root,people,drivers,cars,step,requested,delivered}",
+   "note": "drivers are seated in life cars (visible, hands on wheel); pass people (not drivers) to direct() with the cast"
+  },
+  "sounds": {
+   "registry": "template/audio/registry.mjs",
+   "scene": [
+    "car_horn",
+    "police_whistle",
+    "group_laugh",
+    "laugh_small",
+    "brake_squeal",
+    "bite_crunch",
+    "rain_patter",
+    "thud_big",
+    "sparkle_pop",
+    "fall_whistle",
+    "quack",
+    "frog_croak",
+    "cat_meow",
+    "penguin_chirp",
+    "fox_yip",
+    "coin_rain"
+   ]
+  },
+  "town_rule": {
+   "api": "coinSystem()/coinPile()/heroCoin()/townCounter(d,n)/escalatingFace(n,faces)/proceduralAnimal(kind,opts); world({clearStage:{x,z,rx,rz}})",
+   "animals": [
+    "duck",
+    "frog",
+    "cat",
+    "penguin",
+    "fox"
+   ],
+   "animal_modes": [
+    "walk",
+    "idle",
+    "sit",
+    "laugh",
+    "hop"
+   ],
+   "sounds": [
+    "quack",
+    "frog_croak",
+    "cat_meow",
+    "penguin_chirp",
+    "fox_yip",
+    "coin_rain"
+   ],
+   "example": "template/scenes/townrule-example.js + template/samples/townrule-koin-emas.story.json",
+   "sheet": "catalog/engine-08-townrule.jpg"
+  }
+ }
+}
