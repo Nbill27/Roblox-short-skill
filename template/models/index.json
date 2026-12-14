@@ -1,0 +1,4753 @@
+{
+  "npc_civilian": {
+    "title": "Civilian NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.877,
+      "z": 0.442
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 336,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.009
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_police": {
+    "title": "Police Officer NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.822,
+      "z": 0.607
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 348,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.055
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_doctor": {
+    "title": "Doctor NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.914,
+      "z": 0.497
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 460,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.018
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_firefighter": {
+    "title": "Firefighter NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.914,
+      "z": 0.646
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 500,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.028
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_student": {
+    "title": "Student NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.785,
+      "z": 0.589
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 312,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.064
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_builder": {
+    "title": "Construction Worker NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.895,
+      "z": 0.592
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 512,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "npc_shopkeeper": {
+    "title": "Shopkeeper NPC",
+    "class": "character",
+    "category": "characters",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.785,
+      "z": 0.474
+    },
+    "front": "+Z",
+    "describe": "NPC latar dengan wajah terbaca; head/arms/legs bisa dianimasikan via part(). Pakai Classic() untuk dialog/ekspresi.",
+    "mesh_count": 6,
+    "triangle_count": 336,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.007
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "house_suburban": {
+    "title": "Suburban House",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 6.75,
+      "y": 4.915,
+      "z": 7.925
+    },
+    "front": "+Z",
+    "describe": "Suburban House. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 16,
+    "triangle_count": 926,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "front_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "chimney_15",
+      "window_mullion_h_14",
+      "window_mullion_v_13",
+      "window_glass_12",
+      "window_frame_11",
+      "window_mullion_h_10",
+      "window_mullion_v_9",
+      "window_glass_8",
+      "window_frame_7",
+      "gable_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "roof_tiles",
+      "front_door",
+      "side_windows",
+      "porch"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 1.138
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "shop_corner": {
+    "title": "Corner Shop",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 7.26,
+      "y": 5.015,
+      "z": 6.795
+    },
+    "front": "+Z",
+    "describe": "Corner Shop. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 25,
+    "triangle_count": 1114,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "front_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "shop_sign_23",
+      "awning_stripe_22",
+      "awning_stripe_21",
+      "awning_stripe_20",
+      "awning_stripe_19",
+      "awning_stripe_18",
+      "awning_stripe_17",
+      "awning_16",
+      "chimney_15",
+      "window_mullion_h_14",
+      "window_mullion_v_13",
+      "window_glass_12",
+      "window_frame_11",
+      "window_mullion_h_10",
+      "window_mullion_v_9",
+      "window_glass_8",
+      "window_frame_7",
+      "gable_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "roof_tiles",
+      "front_door",
+      "side_windows",
+      "signage_text",
+      "shop_props"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.423
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "school_small": {
+    "title": "Small School",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 8.88,
+      "y": 4.8,
+      "z": 7.01
+    },
+    "front": "+Z",
+    "describe": "Small School. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 41,
+    "triangle_count": 1396,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "double_door_5": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "school_sign_38",
+      "window_mullion_h_37",
+      "window_mullion_v_36",
+      "window_glass_35",
+      "window_frame_34",
+      "window_mullion_h_33",
+      "window_mullion_v_32",
+      "window_glass_31",
+      "window_frame_30",
+      "window_mullion_h_29",
+      "window_mullion_v_28",
+      "window_glass_27",
+      "window_frame_26",
+      "window_mullion_h_25",
+      "window_mullion_v_24",
+      "window_glass_23",
+      "window_frame_22",
+      "window_mullion_h_21",
+      "window_mullion_v_20",
+      "window_glass_19",
+      "window_frame_18",
+      "window_mullion_h_17",
+      "window_mullion_v_16",
+      "window_glass_15",
+      "window_frame_14",
+      "window_mullion_h_13",
+      "window_mullion_v_12",
+      "window_glass_11",
+      "window_frame_10",
+      "window_mullion_h_9",
+      "window_mullion_v_8",
+      "window_glass_7",
+      "window_frame_6",
+      "double_door_5",
+      "entrance_portal_4",
+      "flat_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "signage_text",
+      "side_windows",
+      "flag"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.115,
+      "z": 0.13
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "hospital_small": {
+    "title": "Small Hospital",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 8.45,
+      "y": 4.08,
+      "z": 7.875
+    },
+    "front": "+Z",
+    "describe": "Small Hospital. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 27,
+    "triangle_count": 744,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_5": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "medical_cross_h_24",
+      "medical_cross_v_23",
+      "medical_sign_22",
+      "window_mullion_h_21",
+      "window_mullion_v_20",
+      "window_glass_19",
+      "window_frame_18",
+      "window_mullion_h_17",
+      "window_mullion_v_16",
+      "window_glass_15",
+      "window_frame_14",
+      "window_mullion_h_13",
+      "window_mullion_v_12",
+      "window_glass_11",
+      "window_frame_10",
+      "window_mullion_h_9",
+      "window_mullion_v_8",
+      "window_glass_7",
+      "window_frame_6",
+      "door_5",
+      "entrance_4",
+      "flat_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "signage_text",
+      "side_windows",
+      "hospital_cross"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.712
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "police_station": {
+    "title": "Police Station",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 8.4,
+      "y": 4.6,
+      "z": 6.67
+    },
+    "front": "+Z",
+    "describe": "Police Station. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 1,
+    "triangle_count": 916,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "building"
+    ],
+    "animatable": false,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.01
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "warehouse_small": {
+    "title": "Small Warehouse",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 9.25,
+      "y": 4.865,
+      "z": 8.325
+    },
+    "front": "+Z",
+    "describe": "Small Warehouse. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 22,
+    "triangle_count": 1446,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "window_mullion_h_18",
+      "window_mullion_v_17",
+      "window_glass_16",
+      "window_frame_15",
+      "window_mullion_h_14",
+      "window_mullion_v_13",
+      "window_glass_12",
+      "window_frame_11",
+      "door_rib_10",
+      "door_rib_9",
+      "door_rib_8",
+      "door_rib_7",
+      "door_rib_6",
+      "door_rib_5",
+      "roller_door_4",
+      "metal_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "roof_tiles",
+      "side_windows",
+      "warehouse_sign",
+      "side_windows_2"
+    ],
+    "animatable": false,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.438
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "apartment_block": {
+    "title": "Apartment Block",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 7.65,
+      "y": 6.72,
+      "z": 7.252
+    },
+    "front": "+Z",
+    "describe": "Apartment Block. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 38,
+    "triangle_count": 2184,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "entrance_36",
+      "window_mullion_h_35",
+      "window_mullion_v_34",
+      "window_glass_33",
+      "window_frame_32",
+      "window_mullion_h_31",
+      "window_mullion_v_30",
+      "window_glass_29",
+      "window_frame_28",
+      "window_mullion_h_27",
+      "window_mullion_v_26",
+      "window_glass_25",
+      "window_frame_24",
+      "window_mullion_h_23",
+      "window_mullion_v_22",
+      "window_glass_21",
+      "window_frame_20",
+      "window_mullion_h_19",
+      "window_mullion_v_18",
+      "window_glass_17",
+      "window_frame_16",
+      "window_mullion_h_15",
+      "window_mullion_v_14",
+      "window_glass_13",
+      "window_frame_12",
+      "window_mullion_h_11",
+      "window_mullion_v_10",
+      "window_glass_9",
+      "window_frame_8",
+      "window_mullion_h_7",
+      "window_mullion_v_6",
+      "window_glass_5",
+      "window_frame_4",
+      "flat_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "side_windows",
+      "apartment_sign"
+    ],
+    "animatable": false,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.501
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "car_sedan": {
+    "title": "Compact Sedan",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.27,
+      "y": 1.69,
+      "z": 4.475
+    },
+    "front": "+Z",
+    "describe": "Compact Sedan. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 10,
+    "triangle_count": 1544,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_rr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rl": {
+        "axis": "y"
+      },
+      "steering_wheel": {
+        "axis": "x"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_rr",
+      "door_fl",
+      "door_rl",
+      "steering_wheel",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.017
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "police_cruiser": {
+    "title": "Police Cruiser",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.27,
+      "y": 1.95,
+      "z": 4.475
+    },
+    "front": "+Z",
+    "describe": "Police Cruiser. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 10,
+    "triangle_count": 3980,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_rr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rl": {
+        "axis": "y"
+      },
+      "steering_wheel": {
+        "axis": "x"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_rr",
+      "door_fl",
+      "door_rl",
+      "steering_wheel",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.017
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "ambulance": {
+    "title": "Ambulance",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.47,
+      "y": 2.47,
+      "z": 5.46
+    },
+    "front": "+Z",
+    "describe": "Ambulance. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 9,
+    "triangle_count": 3228,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rear_r": {
+        "axis": "y"
+      },
+      "door_rear_l": {
+        "axis": "y"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_fl",
+      "door_rear_r",
+      "door_rear_l",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "city_bus": {
+    "title": "City Bus",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.71,
+      "y": 2.96,
+      "z": 7.36
+    },
+    "front": "+Z",
+    "describe": "City Bus. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 7,
+    "triangle_count": 2244,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_rr": {
+        "axis": "y"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_rr",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "pickup_truck": {
+    "title": "Pickup Truck",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.32,
+      "y": 1.91,
+      "z": 5.04
+    },
+    "front": "+Z",
+    "describe": "Pickup Truck. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 7,
+    "triangle_count": 1268,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_fl",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "delivery_van": {
+    "title": "Delivery Van",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.42,
+      "y": 2.27,
+      "z": 5.16
+    },
+    "front": "+Z",
+    "describe": "Delivery Van. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 9,
+    "triangle_count": 2304,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rear_r": {
+        "axis": "y"
+      },
+      "door_rear_l": {
+        "axis": "y"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_fl",
+      "door_rear_r",
+      "door_rear_l",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "street_lamp": {
+    "title": "Street Lamp",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.665,
+      "y": 4.104,
+      "z": 1.52
+    },
+    "front": "+Z",
+    "describe": "A tall street lamp with base, curved arm and warm lamp panel.",
+    "mesh_count": 5,
+    "triangle_count": 168,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "light_panel_5",
+      "lamp_housing_4",
+      "arm_3",
+      "pole_2",
+      "base_1"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.428
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "lamp": {
+        "albedo": "#ffc525",
+        "color": "#ffdf9e",
+        "intensity": 1.4
+      }
+    }
+  },
+  "traffic_light": {
+    "title": "Traffic Light",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.665,
+      "y": 3.092,
+      "z": 0.802
+    },
+    "front": "+Z",
+    "describe": "Three-aspect traffic signal on a weighted pole.",
+    "mesh_count": 7,
+    "triangle_count": 300,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "base_6",
+      "signal_lens_5",
+      "signal_lens_4",
+      "signal_lens_3",
+      "signal_body_2",
+      "pole_1",
+      "signal_visors"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.068
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "signal_lens_5": {
+        "albedo": "#0ecb45",
+        "color": "#0ecb45",
+        "intensity": 1.1
+      },
+      "signal_lens_4": {
+        "albedo": "#ffb300",
+        "color": "#ffb300",
+        "intensity": 1.1
+      },
+      "signal_lens_3": {
+        "albedo": "#ff110b",
+        "color": "#ff110b",
+        "intensity": 1.1
+      }
+    }
+  },
+  "fire_hydrant": {
+    "title": "Fire Hydrant",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.39,
+      "y": 0.671,
+      "z": 0.343
+    },
+    "front": "+Z",
+    "describe": "Classic red hydrant with side nozzles and metal caps.",
+    "mesh_count": 5,
+    "triangle_count": 240,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "top_nozzle_5",
+      "side_nozzle_4",
+      "cap_3",
+      "body_2",
+      "base_1"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.023,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "trash_bin": {
+    "title": "Trash Bin",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.572,
+      "y": 0.786,
+      "z": 0.528
+    },
+    "front": "+Z",
+    "describe": "Lidded public waste bin with recessed front panel and wheels.",
+    "mesh_count": 6,
+    "triangle_count": 144,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "wheel_6": {
+        "axis": "x"
+      },
+      "wheel_5": {
+        "axis": "x"
+      },
+      "lid_2": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "wheel_6",
+      "wheel_5",
+      "handle_4",
+      "front_panel_3",
+      "lid_2",
+      "bin_body_1"
+    ],
+    "animatable": true,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.017
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "mailbox": {
+    "title": "Mailbox",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.564,
+      "y": 1.125,
+      "z": 0.42
+    },
+    "front": "+Z",
+    "describe": "Blue street mailbox with letter slot and red flag.",
+    "mesh_count": 6,
+    "triangle_count": 420,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "base_5",
+      "flag_4",
+      "slot_3",
+      "box_2",
+      "post_1",
+      "mailbox_sign"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.027,
+      "z": 0.036
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "road_cone": {
+    "title": "Road Cone",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.36,
+      "y": 0.5,
+      "z": 0.36
+    },
+    "front": "+Z",
+    "describe": "Orange traffic cone with reflective white band.",
+    "mesh_count": 1,
+    "triangle_count": 180,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "cone"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "construction_barrier": {
+    "title": "Construction Barrier",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.936,
+      "y": 1.034,
+      "z": 0.573
+    },
+    "front": "+Z",
+    "describe": "Red and white striped road barrier with weighted feet.",
+    "mesh_count": 7,
+    "triangle_count": 132,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "foot_6",
+      "foot_5",
+      "hazard_stripe_4",
+      "hazard_stripe_3",
+      "hazard_stripe_2",
+      "barrier_body_1",
+      "barrier_stripes"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.014
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "park_bench": {
+    "title": "Park Bench",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.567,
+      "y": 1.216,
+      "z": 0.846
+    },
+    "front": "+Z",
+    "describe": "Wooden slatted bench with dark metal supports.",
+    "mesh_count": 11,
+    "triangle_count": 132,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "back_support_11",
+      "leg_10",
+      "back_support_9",
+      "leg_8",
+      "back_slat_7",
+      "back_slat_6",
+      "back_slat_5",
+      "seat_slat_4",
+      "seat_slat_3",
+      "seat_slat_2",
+      "seat_slat_1"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.043
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "bus_stop": {
+    "title": "Bus Stop Shelter",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 3.573,
+      "y": 2.525,
+      "z": 1.296
+    },
+    "front": "+Z",
+    "describe": "Open shelter with glass back panel, roof, bench and route sign.",
+    "mesh_count": 7,
+    "triangle_count": 684,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "route_sign_6",
+      "bench_5",
+      "back_glass_4",
+      "roof_3",
+      "support_2",
+      "support_1",
+      "halte_sign"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.347,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "vending_machine": {
+    "title": "Vending Machine",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.146,
+      "y": 2.103,
+      "z": 0.845
+    },
+    "front": "+Z",
+    "describe": "Red vending machine with glass display, product shelves and collection slot.",
+    "mesh_count": 14,
+    "triangle_count": 1356,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "dispense_13",
+      "coin_slot_12",
+      "product_11",
+      "product_10",
+      "product_9",
+      "product_8",
+      "product_7",
+      "product_6",
+      "product_5",
+      "product_4",
+      "product_3",
+      "display_2",
+      "cabinet_1",
+      "vending_detail"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.091
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "chair": {
+    "title": "Dining Chair",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 0.46,
+      "y": 0.98,
+      "z": 0.448
+    },
+    "front": "+Z",
+    "describe": "Wooden four-leg chair with broad seat and tall back.",
+    "mesh_count": 1,
+    "triangle_count": 108,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "chair"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.004
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "dining_table": {
+    "title": "Dining Table",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.9,
+      "y": 0.766,
+      "z": 1.188
+    },
+    "front": "+Z",
+    "describe": "Rectangular wood dining table with four sturdy legs.",
+    "mesh_count": 5,
+    "triangle_count": 60,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "leg_5",
+      "leg_4",
+      "leg_3",
+      "leg_2",
+      "table_top_1"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "sofa": {
+    "title": "Three-seat Sofa",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 2.218,
+      "y": 1.118,
+      "z": 0.88
+    },
+    "front": "+Z",
+    "describe": "Blocky upholstered sofa with cushions, back and armrests.",
+    "mesh_count": 7,
+    "triangle_count": 84,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "arm_7",
+      "arm_6",
+      "seat_cushion_5",
+      "seat_cushion_4",
+      "seat_cushion_3",
+      "back_2",
+      "base_1"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "bed": {
+    "title": "Single Bed",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.05,
+      "y": 1.05,
+      "z": 2.17
+    },
+    "front": "+Z",
+    "describe": "Single bed with wooden frame, mattress, pillow, blanket and headboard.",
+    "mesh_count": 1,
+    "triangle_count": 72,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "bed"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "office_desk": {
+    "title": "Office Desk",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.9,
+      "y": 0.772,
+      "z": 0.902
+    },
+    "front": "+Z",
+    "describe": "Office desk with drawer and four legs.",
+    "mesh_count": 7,
+    "triangle_count": 84,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "drawer_handle_7",
+      "drawer_6",
+      "leg_5",
+      "leg_4",
+      "leg_3",
+      "leg_2",
+      "top_1"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "locker": {
+    "title": "School Lockers",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.339,
+      "y": 1.805,
+      "z": 0.537
+    },
+    "front": "+Z",
+    "describe": "Three connected blue metal lockers with doors, vents and handles.",
+    "mesh_count": 6,
+    "triangle_count": 216,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "locker_door_14": {
+        "axis": "y"
+      },
+      "locker_door_8": {
+        "axis": "y"
+      },
+      "locker_door_2": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "locker_body_13",
+      "locker_body_7",
+      "locker_body_1",
+      "locker_door_14",
+      "locker_door_8",
+      "locker_door_2"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.04
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "bookshelf": {
+    "title": "Bookshelf",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.16,
+      "y": 1.95,
+      "z": 0.36
+    },
+    "front": "+Z",
+    "describe": "Open wooden bookcase with three shelves of colourful books.",
+    "mesh_count": 1,
+    "triangle_count": 768,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "shelf"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "desktop_computer": {
+    "title": "Desktop Computer",
+    "class": "prop",
+    "category": "electronics",
+    "size_m": {
+      "x": 0.869,
+      "y": 0.542,
+      "z": 0.619
+    },
+    "front": "+Z",
+    "describe": "Desktop monitor, stand, keyboard, mouse and PC tower.",
+    "mesh_count": 4,
+    "triangle_count": 740,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "monitor",
+      "keyboard",
+      "mouse",
+      "tower"
+    ],
+    "animatable": false,
+    "scale_class": "desk-prop",
+    "origin_offset_m": {
+      "x": -0.08,
+      "z": 0.08
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry",
+    "place_y_m": 0.75
+  },
+  "laptop": {
+    "title": "Laptop",
+    "class": "prop",
+    "category": "electronics",
+    "size_m": {
+      "x": 0.34,
+      "y": 0.275,
+      "z": 0.272
+    },
+    "front": "+Z",
+    "describe": "Open laptop with keyboard, touchpad and blue screen.",
+    "mesh_count": 2,
+    "triangle_count": 396,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "lid": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "base",
+      "lid"
+    ],
+    "animatable": true,
+    "scale_class": "desk-prop",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.016
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry",
+    "place_y_m": 0.75
+  },
+  "oak_tree": {
+    "title": "Oak Tree",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 3.22,
+      "y": 4.75,
+      "z": 2.73
+    },
+    "front": "+Z",
+    "describe": "Stylized broadleaf low-poly tree with trunk and clustered canopy.",
+    "mesh_count": 6,
+    "triangle_count": 1640,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "leaf_cluster_6",
+      "leaf_cluster_5",
+      "leaf_cluster_4",
+      "leaf_cluster_3",
+      "leaf_cluster_2",
+      "trunk_1"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.03,
+      "z": 0.115
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "palm_tree": {
+    "title": "Palm Tree",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 3.523,
+      "y": 3.633,
+      "z": 3.59
+    },
+    "front": "+Z",
+    "describe": "Tropical palm tree with segmented trunk and radial fronds.",
+    "mesh_count": 11,
+    "triangle_count": 2610,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "frond_0": {
+        "axis": "z"
+      },
+      "frond_1": {
+        "axis": "z"
+      },
+      "frond_2": {
+        "axis": "z"
+      },
+      "frond_3": {
+        "axis": "z"
+      },
+      "frond_4": {
+        "axis": "z"
+      },
+      "frond_5": {
+        "axis": "z"
+      },
+      "frond_6": {
+        "axis": "z"
+      },
+      "frond_7": {
+        "axis": "z"
+      },
+      "frond_8": {
+        "axis": "z"
+      }
+    },
+    "parts": [
+      "trunk",
+      "frond_0",
+      "frond_1",
+      "frond_2",
+      "frond_3",
+      "frond_4",
+      "frond_5",
+      "frond_6",
+      "frond_7",
+      "frond_8",
+      "coconuts"
+    ],
+    "animatable": true,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.623,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "burger": {
+    "title": "Cheeseburger",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.21,
+      "y": 0.144,
+      "z": 0.21
+    },
+    "front": "+Z",
+    "describe": "Layered toy burger with buns, patty, cheese, lettuce and sesame seeds.",
+    "mesh_count": 2,
+    "triangle_count": 736,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "plate",
+      "burger"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "pizza_box": {
+    "title": "Pizza Box",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.416,
+      "y": 0.398,
+      "z": 0.476
+    },
+    "front": "+Z",
+    "describe": "Square pizza box with a detailed pepperoni pizza insert.",
+    "mesh_count": 3,
+    "triangle_count": 1012,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "lid": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "box_base",
+      "pizza",
+      "lid"
+    ],
+    "animatable": true,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.058
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "soda_cup": {
+    "title": "Soda Cup",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.125,
+      "y": 0.262,
+      "z": 0.094
+    },
+    "front": "+Z",
+    "describe": "Red takeaway soda cup with lid and straw.",
+    "mesh_count": 1,
+    "triangle_count": 196,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "cup"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.015,
+      "z": -0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "smartphone": {
+    "title": "Smartphone",
+    "class": "prop",
+    "category": "electronics",
+    "size_m": {
+      "x": 0.078,
+      "y": 0.156,
+      "z": 0.015
+    },
+    "front": "+Z",
+    "describe": "Modern smartphone with glass display, camera and home button.",
+    "mesh_count": 1,
+    "triangle_count": 108,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "phone"
+    ],
+    "animatable": false,
+    "scale_class": "hand-prop",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.003
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "suitcase": {
+    "title": "Travel Suitcase",
+    "class": "prop",
+    "category": "props",
+    "size_m": {
+      "x": 0.46,
+      "y": 0.942,
+      "z": 0.22
+    },
+    "front": "+Z",
+    "describe": "Rolling suitcase with contrasting front panel, handle and wheels.",
+    "mesh_count": 3,
+    "triangle_count": 468,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "wheel_right": {
+        "axis": "x"
+      },
+      "wheel_left": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "case",
+      "wheel_right",
+      "wheel_left"
+    ],
+    "animatable": true,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.01
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_dog": {
+    "title": "Friendly Dog",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.4,
+      "y": 0.717,
+      "z": 1.16
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1442,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "leg_fr": {
+        "axis": "x"
+      },
+      "leg_fl": {
+        "axis": "x"
+      },
+      "leg_rr": {
+        "axis": "x"
+      },
+      "leg_rl": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "leg_fr",
+      "leg_fl",
+      "leg_rr",
+      "leg_rl",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.065
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_cat": {
+    "title": "Pet Cat",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.201,
+      "y": 0.472,
+      "z": 0.766
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1450,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "leg_fr": {
+        "axis": "x"
+      },
+      "leg_fl": {
+        "axis": "x"
+      },
+      "leg_rr": {
+        "axis": "x"
+      },
+      "leg_rl": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "leg_fr",
+      "leg_fl",
+      "leg_rr",
+      "leg_rl",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.046
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_cow": {
+    "title": "Farm Cow",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.932,
+      "y": 1.573,
+      "z": 2.51
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 2152,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "leg_fr": {
+        "axis": "x"
+      },
+      "leg_fl": {
+        "axis": "x"
+      },
+      "leg_rr": {
+        "axis": "x"
+      },
+      "leg_rl": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "leg_fr",
+      "leg_fl",
+      "leg_rr",
+      "leg_rl",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.009,
+      "z": 0.084
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_horse": {
+    "title": "Farm Horse",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.66,
+      "y": 2.011,
+      "z": 2.445
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1344,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "leg_fr": {
+        "axis": "x"
+      },
+      "leg_fl": {
+        "axis": "x"
+      },
+      "leg_rr": {
+        "axis": "x"
+      },
+      "leg_rl": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "leg_fr",
+      "leg_fl",
+      "leg_rr",
+      "leg_rl",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.083
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "gas_station": {
+    "title": "Gas Station",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 7.202,
+      "y": 3.85,
+      "z": 7.1
+    },
+    "front": "+Z",
+    "describe": "Small convenience store with fuel canopy and three detailed pumps.",
+    "mesh_count": 26,
+    "triangle_count": 1260,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "store_door_5": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "fuel_nozzle_25",
+      "pump_hose_24",
+      "pump_screen_23",
+      "pump_display_22",
+      "fuel_pump_21",
+      "fuel_nozzle_20",
+      "pump_hose_19",
+      "pump_screen_18",
+      "pump_display_17",
+      "fuel_pump_16",
+      "fuel_nozzle_15",
+      "pump_hose_14",
+      "pump_screen_13",
+      "pump_display_12",
+      "fuel_pump_11",
+      "canopy_column_10",
+      "canopy_column_9",
+      "canopy_column_8",
+      "canopy_column_7",
+      "canopy_6",
+      "store_door_5",
+      "storefront_glass_4",
+      "flat_roof_3",
+      "store_2",
+      "foundation_1",
+      "spbu_sign"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.001,
+      "z": 0.05
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "gas_pump": {
+    "title": "Fuel Pump",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.465,
+      "y": 1.503,
+      "z": 0.69
+    },
+    "front": "+Z",
+    "describe": "Standalone fuel dispenser with screen, hose and nozzle.",
+    "mesh_count": 8,
+    "triangle_count": 554,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "nozzle_7",
+      "hose_6",
+      "lower_panel_5",
+      "screen_4",
+      "display_3",
+      "pump_body_2",
+      "base_1",
+      "pump_hose"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.319,
+      "z": 0.014
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "shopping_cart": {
+    "title": "Shopping Cart",
+    "class": "prop",
+    "category": "retail",
+    "size_m": {
+      "x": 0.715,
+      "y": 1.048,
+      "z": 1.093
+    },
+    "front": "+Z",
+    "describe": "Metal supermarket trolley with basket grid, handle and wheels.",
+    "mesh_count": 5,
+    "triangle_count": 1204,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "basket",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.061
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "cash_register": {
+    "title": "Cash Register",
+    "class": "prop",
+    "category": "retail",
+    "size_m": {
+      "x": 0.42,
+      "y": 0.471,
+      "z": 0.418
+    },
+    "front": "+Z",
+    "describe": "Point-of-sale register with keypad and customer-facing display.",
+    "mesh_count": 1,
+    "triangle_count": 456,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "register"
+    ],
+    "animatable": false,
+    "scale_class": "desk-prop",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.002
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry",
+    "place_y_m": 0.75
+  },
+  "refrigerator": {
+    "title": "Refrigerator",
+    "class": "prop",
+    "category": "appliances",
+    "size_m": {
+      "x": 1.14,
+      "y": 1.89,
+      "z": 0.845
+    },
+    "front": "+Z",
+    "describe": "Two-door home refrigerator with separated freezer and door handles.",
+    "mesh_count": 3,
+    "triangle_count": 60,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "main_door": {
+        "axis": "y"
+      },
+      "freezer_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "cabinet_1",
+      "main_door",
+      "freezer_door"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.052
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "toilet": {
+    "title": "Toilet",
+    "class": "prop",
+    "category": "bathroom",
+    "size_m": {
+      "x": 0.54,
+      "y": 0.885,
+      "z": 0.7
+    },
+    "front": "+Z",
+    "describe": "Blocky bathroom toilet with tank, seat and flush button.",
+    "mesh_count": 1,
+    "triangle_count": 220,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "toilet"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.06
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "cafe_shop": {
+    "title": "Corner Cafe",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 6.95,
+      "y": 4.965,
+      "z": 8.275
+    },
+    "front": "+Z",
+    "describe": "Corner Cafe. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 25,
+    "triangle_count": 1430,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "front_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "shop_sign_23",
+      "awning_stripe_22",
+      "awning_stripe_21",
+      "awning_stripe_20",
+      "awning_stripe_19",
+      "awning_stripe_18",
+      "awning_stripe_17",
+      "awning_16",
+      "chimney_15",
+      "window_mullion_h_14",
+      "window_mullion_v_13",
+      "window_glass_12",
+      "window_frame_11",
+      "window_mullion_h_10",
+      "window_mullion_v_9",
+      "window_glass_8",
+      "window_frame_7",
+      "gable_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "roof_tiles",
+      "front_door",
+      "side_windows",
+      "signage_text",
+      "cafe_props"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 1.163
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "fire_station": {
+    "title": "Fire Station",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 8.4,
+      "y": 3.94,
+      "z": 6.525
+    },
+    "front": "+Z",
+    "describe": "Fire Station. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 1,
+    "triangle_count": 1248,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "building"
+    ],
+    "animatable": false,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.062
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "town_hall": {
+    "title": "Town Hall",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 9.45,
+      "y": 7.475,
+      "z": 8.985
+    },
+    "front": "+Z",
+    "describe": "Town Hall. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 22,
+    "triangle_count": 2378,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "entrance_20",
+      "window_mullion_h_19",
+      "window_mullion_v_18",
+      "window_glass_17",
+      "window_frame_16",
+      "window_mullion_h_15",
+      "window_mullion_v_14",
+      "window_glass_13",
+      "window_frame_12",
+      "window_mullion_h_11",
+      "window_mullion_v_10",
+      "window_glass_9",
+      "window_frame_8",
+      "window_mullion_h_7",
+      "window_mullion_v_6",
+      "window_glass_5",
+      "window_frame_4",
+      "flat_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "town_hall_front",
+      "side_windows"
+    ],
+    "animatable": false,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.767
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "restaurant": {
+    "title": "Family Restaurant",
+    "class": "building",
+    "category": "buildings",
+    "size_m": {
+      "x": 7.85,
+      "y": 5.215,
+      "z": 7.219
+    },
+    "front": "+Z",
+    "describe": "Family Restaurant. Detailed low-poly Roblox-style building; entrance faces +Z.",
+    "mesh_count": 25,
+    "triangle_count": 2030,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "front_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "shop_sign_23",
+      "awning_stripe_22",
+      "awning_stripe_21",
+      "awning_stripe_20",
+      "awning_stripe_19",
+      "awning_stripe_18",
+      "awning_stripe_17",
+      "awning_16",
+      "chimney_15",
+      "window_mullion_h_14",
+      "window_mullion_v_13",
+      "window_glass_12",
+      "window_frame_11",
+      "window_mullion_h_10",
+      "window_mullion_v_9",
+      "window_glass_8",
+      "window_frame_7",
+      "gable_roof_3",
+      "main_walls_2",
+      "foundation_1",
+      "roof_tiles",
+      "front_door",
+      "side_windows",
+      "signage_text",
+      "resto_props"
+    ],
+    "animatable": true,
+    "scale_class": "building",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.434
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry",
+    "night": {
+      "windows": {
+        "albedo": "#91d8f7",
+        "color": "#ffd98a",
+        "intensity": 0.9
+      }
+    }
+  },
+  "taxi": {
+    "title": "City Taxi",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.27,
+      "y": 2.0,
+      "z": 4.475
+    },
+    "front": "+Z",
+    "describe": "City Taxi. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 12,
+    "triangle_count": 3548,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_rr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rl": {
+        "axis": "y"
+      },
+      "steering_wheel": {
+        "axis": "x"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_rr",
+      "door_fl",
+      "door_rl",
+      "checker_stripe",
+      "checker_stripe_2",
+      "steering_wheel",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.017
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "fire_engine": {
+    "title": "Fire Engine",
+    "class": "vehicle",
+    "category": "vehicles",
+    "size_m": {
+      "x": 2.62,
+      "y": 2.93,
+      "z": 6.16
+    },
+    "front": "+Z",
+    "describe": "Fire Engine. Rebuilt detailed vehicle model; front faces +Z.",
+    "mesh_count": 9,
+    "triangle_count": 3516,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_rear_r": {
+        "axis": "y"
+      },
+      "door_rear_l": {
+        "axis": "y"
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_fl",
+      "door_rear_r",
+      "door_rear_l",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-chunky",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "motorcycle": {
+    "title": "Motorcycle",
+    "class": "vehicle-light",
+    "category": "vehicles",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.415,
+      "z": 2.57
+    },
+    "front": "+Z",
+    "describe": "Motorcycle, detailed static Roblox-style vehicle; front faces +Z.",
+    "mesh_count": 4,
+    "triangle_count": 656,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "handlebar": {
+        "axis": "y"
+      },
+      "wheel_front": {
+        "axis": "x"
+      },
+      "wheel_rear": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "handlebar",
+      "wheel_front",
+      "wheel_rear"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "bicycle": {
+    "title": "City Bicycle",
+    "class": "vehicle-light",
+    "category": "vehicles",
+    "size_m": {
+      "x": 0.76,
+      "y": 1.143,
+      "z": 1.983
+    },
+    "front": "+Z",
+    "describe": "City Bicycle, detailed static Roblox-style vehicle; front faces +Z.",
+    "mesh_count": 5,
+    "triangle_count": 1044,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "handlebar": {
+        "axis": "y"
+      },
+      "pedal_crank": {
+        "axis": "x"
+      },
+      "wheel_front": {
+        "axis": "x"
+      },
+      "wheel_rear": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "frame",
+      "handlebar",
+      "pedal_crank",
+      "wheel_front",
+      "wheel_rear"
+    ],
+    "animatable": true,
+    "scale_class": "vehicle-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "street_sign": {
+    "title": "Street Direction Sign",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.845,
+      "y": 2.52,
+      "z": 0.32
+    },
+    "front": "+Z",
+    "describe": "Blue directional road sign on a metal post.",
+    "mesh_count": 1,
+    "triangle_count": 1452,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "sign"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.117,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "parking_meter": {
+    "title": "Parking Meter",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.317,
+      "y": 1.294,
+      "z": 0.264
+    },
+    "front": "+Z",
+    "describe": "Sidewalk parking meter with digital display, button and coin slot.",
+    "mesh_count": 7,
+    "triangle_count": 192,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "base_7",
+      "coin_slot_6",
+      "button_5",
+      "display_glass_4",
+      "display_3",
+      "meter_body_2",
+      "post_1"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "picnic_table": {
+    "title": "Picnic Table",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 2.024,
+      "y": 1.049,
+      "z": 1.877
+    },
+    "front": "+Z",
+    "describe": "Outdoor wooden picnic table with two attached benches.",
+    "mesh_count": 7,
+    "triangle_count": 84,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "bench_seat_7",
+      "bench_seat_6",
+      "leg_5",
+      "bench_seat_4",
+      "bench_seat_3",
+      "leg_2",
+      "table_top_1"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "playground_slide": {
+    "title": "Playground Slide",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.02,
+      "y": 2.28,
+      "z": 3.205
+    },
+    "front": "+Z",
+    "describe": "Colourful playground platform, ladder, rails and sloped slide.",
+    "mesh_count": 15,
+    "triangle_count": 352,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "ladder_rung_14",
+      "ladder_rung_13",
+      "ladder_rung_12",
+      "ladder_rung_11",
+      "ladder_side_10",
+      "ladder_side_9",
+      "slide_right_rail_8",
+      "slide_left_rail_7",
+      "slide_surface_6",
+      "side_rail_5",
+      "support_4",
+      "side_rail_3",
+      "support_2",
+      "platform_1",
+      "slide_rails"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.623
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "newspaper_box": {
+    "title": "Newspaper Vending Box",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 0.896,
+      "y": 0.96,
+      "z": 0.672
+    },
+    "front": "+Z",
+    "describe": "Small street newspaper vending box with front window and top lid.",
+    "mesh_count": 6,
+    "triangle_count": 672,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "paper_stack_5",
+      "coin_slot_4",
+      "roof_3",
+      "glass_2",
+      "base_1",
+      "news_sign"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.022,
+      "z": 0.048
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "flower_planter": {
+    "title": "Flower Planter",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 1.32,
+      "y": 0.906,
+      "z": 0.58
+    },
+    "front": "+Z",
+    "describe": "Rectangular street planter with soil, stems and colourful flowers.",
+    "mesh_count": 2,
+    "triangle_count": 5796,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "base",
+      "flowers"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "recycling_station": {
+    "title": "Dual Recycling Bins",
+    "class": "prop",
+    "category": "street",
+    "size_m": {
+      "x": 1.573,
+      "y": 1.033,
+      "z": 0.68
+    },
+    "front": "+Z",
+    "describe": "Two colour-coded recycling and waste bins in one station.",
+    "mesh_count": 9,
+    "triangle_count": 1176,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "bin_lid_6": {
+        "axis": "x"
+      },
+      "bin_lid_2": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "slot_8",
+      "label_panel_7",
+      "bin_lid_6",
+      "bin_body_5",
+      "slot_4",
+      "label_panel_3",
+      "bin_lid_2",
+      "bin_body_1",
+      "recycle_sign"
+    ],
+    "animatable": true,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.047,
+      "z": 0.017
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "armchair": {
+    "title": "Upholstered Armchair",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.0,
+      "y": 1.03,
+      "z": 0.85
+    },
+    "front": "+Z",
+    "describe": "Padded toy-style armchair with separate cushions and wooden feet.",
+    "mesh_count": 1,
+    "triangle_count": 200,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "armchair"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.015
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "kitchen_counter": {
+    "title": "Kitchen Counter",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 2.232,
+      "y": 1.08,
+      "z": 0.836
+    },
+    "front": "+Z",
+    "describe": "Kitchen base cabinet with counter, sink, tap and four burner hob.",
+    "mesh_count": 12,
+    "triangle_count": 412,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "cabinet_door_7": {
+        "axis": "y"
+      },
+      "cabinet_door_5": {
+        "axis": "y"
+      },
+      "cabinet_door_3": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "burner_15",
+      "burner_14",
+      "burner_13",
+      "burner_12",
+      "hob_11",
+      "tap_10",
+      "sink_9",
+      "countertop_2",
+      "cabinet_1",
+      "cabinet_door_7",
+      "cabinet_door_5",
+      "cabinet_door_3"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.029
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "wardrobe": {
+    "title": "Bedroom Wardrobe",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.567,
+      "y": 2.156,
+      "z": 0.827
+    },
+    "front": "+Z",
+    "describe": "Double-door wooden wardrobe with handles and lower drawer.",
+    "mesh_count": 5,
+    "triangle_count": 168,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "right_door": {
+        "axis": "y"
+      },
+      "left_door": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "drawer_knob_7",
+      "drawer_6",
+      "carcass_1",
+      "right_door",
+      "left_door"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.071
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "tv_stand": {
+    "title": "Television Console",
+    "class": "prop",
+    "category": "furniture",
+    "size_m": {
+      "x": 1.95,
+      "y": 0.672,
+      "z": 0.695
+    },
+    "front": "+Z",
+    "describe": "TV console cabinet with drawers and a flat-screen television.",
+    "mesh_count": 8,
+    "triangle_count": 204,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "door_6": {
+        "axis": "y"
+      },
+      "door_4": {
+        "axis": "y"
+      },
+      "door_2": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "top_8",
+      "knob_7",
+      "door_6",
+      "knob_5",
+      "door_4",
+      "knob_3",
+      "door_2",
+      "cabinet_1"
+    ],
+    "animatable": true,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.016
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "television": {
+    "title": "Flat-screen Television",
+    "class": "prop",
+    "category": "electronics",
+    "size_m": {
+      "x": 1.32,
+      "y": 1.172,
+      "z": 0.288
+    },
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "describe": "Flat-screen television with bezel, display and two stand feet.",
+    "front": "+Z",
+    "mesh_count": 6,
+    "triangle_count": 108,
+    "rigged": {},
+    "parts": [
+      "stand_6",
+      "stand_5",
+      "status_led_4",
+      "lower_bezel_3",
+      "display_2",
+      "screen_body_1"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "tablet": {
+    "title": "Tablet Device",
+    "class": "prop",
+    "category": "electronics",
+    "size_m": {
+      "x": 0.17,
+      "y": 0.24,
+      "z": 0.018
+    },
+    "front": "+Z",
+    "describe": "Handheld tablet with glass display and camera.",
+    "mesh_count": 1,
+    "triangle_count": 48,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "tablet"
+    ],
+    "animatable": false,
+    "scale_class": "hand-prop",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.003
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "pine_tree": {
+    "title": "Pine Tree",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 2.1,
+      "y": 5.055,
+      "z": 2.1
+    },
+    "front": "+Z",
+    "describe": "Layered evergreen pine with trunk and tiered foliage.",
+    "mesh_count": 8,
+    "triangle_count": 1104,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "leaf_cluster_8",
+      "leaf_cluster_7",
+      "leaf_cluster_6",
+      "pine_layer_5",
+      "pine_layer_4",
+      "pine_layer_3",
+      "pine_layer_2",
+      "trunk_1"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "bush": {
+    "title": "Decorative Bush",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 2.056,
+      "y": 1.141,
+      "z": 1.164
+    },
+    "front": "+Z",
+    "describe": "Clustered foliage shrub in a low rectangular planter.",
+    "mesh_count": 4,
+    "triangle_count": 1280,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "foliage_4",
+      "foliage_3",
+      "foliage_2",
+      "foliage_1"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.032,
+      "z": 0.07
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "repaired-original-geometry"
+  },
+  "flower_bed": {
+    "title": "Flower Bed",
+    "class": "prop",
+    "category": "nature",
+    "size_m": {
+      "x": 1.78,
+      "y": 0.636,
+      "z": 0.68
+    },
+    "front": "+Z",
+    "describe": "Low flower bed with soil, stems and colourful blossoms.",
+    "mesh_count": 2,
+    "triangle_count": 8344,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "base",
+      "flowers"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_rabbit": {
+    "title": "Pet Rabbit",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.3,
+      "y": 0.652,
+      "z": 0.597
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1230,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "leg_fr": {
+        "axis": "x"
+      },
+      "leg_fl": {
+        "axis": "x"
+      },
+      "leg_rr": {
+        "axis": "x"
+      },
+      "leg_rl": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "leg_fr",
+      "leg_fl",
+      "leg_rr",
+      "leg_rl",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.003
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_duck": {
+    "title": "Toy Duck",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.405,
+      "y": 0.51,
+      "z": 0.696
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1092,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "wing_right": {
+        "axis": "z"
+      },
+      "wing_left": {
+        "axis": "z"
+      },
+      "leg_right": {
+        "axis": "x"
+      },
+      "leg_left": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "wing_right",
+      "wing_left",
+      "leg_right",
+      "leg_left",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.001,
+      "z": 0.018
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "animal_bird": {
+    "title": "Blue Bird",
+    "class": "character",
+    "category": "animals",
+    "size_m": {
+      "x": 0.251,
+      "y": 0.36,
+      "z": 0.431
+    },
+    "front": "+Z",
+    "describe": "Hewan skala nyata; leg_*/head/tail bisa dianimasikan via part() (pivot di pangkal).",
+    "mesh_count": 7,
+    "triangle_count": 1028,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {
+      "head": {
+        "axis": "y"
+      },
+      "wing_right": {
+        "axis": "z"
+      },
+      "wing_left": {
+        "axis": "z"
+      },
+      "leg_right": {
+        "axis": "x"
+      },
+      "leg_left": {
+        "axis": "x"
+      },
+      "tail": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "body",
+      "head",
+      "wing_right",
+      "wing_left",
+      "leg_right",
+      "leg_left",
+      "tail"
+    ],
+    "animatable": true,
+    "scale_class": "animal-true",
+    "origin_offset_m": {
+      "x": 0.001,
+      "z": 0.011
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "coffee_mug": {
+    "title": "Coffee Mug",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.122,
+      "y": 0.102,
+      "z": 0.082
+    },
+    "front": "+Z",
+    "describe": "Ceramic mug filled with coffee and side handle.",
+    "mesh_count": 1,
+    "triangle_count": 208,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "mug"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.019,
+      "z": -0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "french_fries": {
+    "title": "French Fries",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.108,
+      "y": 0.207,
+      "z": 0.062
+    },
+    "front": "+Z",
+    "describe": "Red fry carton filled with golden fries.",
+    "mesh_count": 2,
+    "triangle_count": 192,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "fries_box",
+      "fries"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": -0.0,
+      "z": 0.002
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "ice_cream": {
+    "title": "Ice Cream Cone",
+    "class": "prop",
+    "category": "food",
+    "size_m": {
+      "x": 0.096,
+      "y": 0.225,
+      "z": 0.096
+    },
+    "front": "+Z",
+    "describe": "Waffle cone with pink scoop, cherry and wafer stick.",
+    "mesh_count": 2,
+    "triangle_count": 524,
+    "format": "glb",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "rigged": {},
+    "parts": [
+      "cone",
+      "scoop"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "rebuilt-original-geometry"
+  },
+  "warung": {
+    "title": "Warung",
+    "class": "building",
+    "category": "indonesian",
+    "describe": "Warung makan/kios Indonesia: etalase kaca, bangku, papan WARUNG, tabung gas.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 4.215,
+      "y": 2.995,
+      "z": 4.14
+    },
+    "mesh_count": 1,
+    "triangle_count": 1420,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "warung"
+    ],
+    "animatable": false,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": -0.067,
+      "z": 0.47
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "becak": {
+    "title": "Becak",
+    "class": "vehicle-light",
+    "category": "indonesian",
+    "describe": "Becak kayuh: bangku penumpang depan, kanopi, 3 roda berputar (wheel_*), pedal_crank, handlebar.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 1.41,
+      "y": 1.95,
+      "z": 2.419
+    },
+    "mesh_count": 6,
+    "triangle_count": 1746,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "handlebar": {
+        "axis": "y"
+      },
+      "pedal_crank": {
+        "axis": "x"
+      },
+      "wheel_front_right": {
+        "axis": "x"
+      },
+      "wheel_front_left": {
+        "axis": "x"
+      },
+      "wheel_rear": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "becak",
+      "handlebar",
+      "pedal_crank",
+      "wheel_front_right",
+      "wheel_front_left",
+      "wheel_rear"
+    ],
+    "animatable": true,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.11
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "angkot": {
+    "title": "Angkot",
+    "class": "vehicle",
+    "category": "indonesian",
+    "describe": "Angkot: pintu geser kanan (door_sliding, slide sumbu z), papan rute 01, tulisan ANGKOT.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.27,
+      "y": 2.229,
+      "z": 4.76
+    },
+    "mesh_count": 8,
+    "triangle_count": 2808,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "door_fr": {
+        "axis": "y"
+      },
+      "door_fl": {
+        "axis": "y"
+      },
+      "door_sliding": {
+        "axis": "z",
+        "slide": true
+      },
+      "wheel_fr": {
+        "axis": "x"
+      },
+      "wheel_fl": {
+        "axis": "x"
+      },
+      "wheel_rr": {
+        "axis": "x"
+      },
+      "wheel_rl": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "door_fr",
+      "door_fl",
+      "door_sliding",
+      "wheel_fr",
+      "wheel_fl",
+      "wheel_rr",
+      "wheel_rl"
+    ],
+    "animatable": true,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "motor_ojek": {
+    "title": "Motor Ojek",
+    "class": "vehicle-light",
+    "category": "indonesian",
+    "describe": "Motor ojek dengan box pengiriman hijau bertuliskan OJEK; roda/handlebar berputar.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.415,
+      "z": 2.57
+    },
+    "mesh_count": 4,
+    "triangle_count": 1088,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "handlebar": {
+        "axis": "y"
+      },
+      "wheel_front": {
+        "axis": "x"
+      },
+      "wheel_rear": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "body",
+      "handlebar",
+      "wheel_front",
+      "wheel_rear"
+    ],
+    "animatable": true,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "gerobak_bakso": {
+    "title": "Gerobak Bakso",
+    "class": "prop",
+    "category": "indonesian",
+    "describe": "Gerobak bakso: panci kuah, etalase bakso, payung gerobak, papan BAKSO, roda berputar.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.28,
+      "y": 2.415,
+      "z": 1.578
+    },
+    "mesh_count": 3,
+    "triangle_count": 1980,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "wheel_right": {
+        "axis": "x"
+      },
+      "wheel_left": {
+        "axis": "x"
+      }
+    },
+    "parts": [
+      "gerobak",
+      "wheel_right",
+      "wheel_left"
+    ],
+    "animatable": true,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": -0.02,
+      "z": -0.189
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "lapak_pasar": {
+    "title": "Lapak Pasar",
+    "class": "building",
+    "category": "indonesian",
+    "describe": "Lapak pasar: meja dagangan, tumpukan buah/sayur, terpal garis, timbangan gantung, papan PASAR.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 3.08,
+      "y": 2.436,
+      "z": 1.539
+    },
+    "mesh_count": 1,
+    "triangle_count": 5480,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "lapak"
+    ],
+    "animatable": false,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.3
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "musholla": {
+    "title": "Musholla",
+    "class": "building",
+    "category": "indonesian",
+    "describe": "Musholla kecil: kubah hijau, teras, papan MUSHOLLA.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 4.6,
+      "y": 4.67,
+      "z": 4.86
+    },
+    "mesh_count": 1,
+    "triangle_count": 1606,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "musholla"
+    ],
+    "animatable": false,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.28
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "rumah_kampung": {
+    "title": "Rumah Kampung",
+    "class": "building",
+    "category": "indonesian",
+    "describe": "Rumah kampung: atap genteng, teras dengan bangku dan pot tanaman.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 4.5,
+      "y": 3.725,
+      "z": 4.725
+    },
+    "mesh_count": 1,
+    "triangle_count": 472,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "rumah"
+    ],
+    "animatable": false,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.263
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "sawah": {
+    "title": "Sawah",
+    "class": "nature",
+    "category": "indonesian",
+    "describe": "Petak sawah berair dengan bibit padi dan orang-orangan sawah.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 4.4,
+      "y": 1.86,
+      "z": 3.4
+    },
+    "mesh_count": 1,
+    "triangle_count": 2896,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "sawah"
+    ],
+    "animatable": false,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "pohon_kelapa": {
+    "title": "Pohon Kelapa",
+    "class": "nature",
+    "category": "indonesian",
+    "describe": "Pohon kelapa: batang melengkung, pelepah menjuntai (frond_* bisa bergoyang), buah kelapa.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 4.157,
+      "y": 4.287,
+      "z": 4.237
+    },
+    "mesh_count": 11,
+    "triangle_count": 2610,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "frond_0": {
+        "axis": "z"
+      },
+      "frond_1": {
+        "axis": "z"
+      },
+      "frond_2": {
+        "axis": "z"
+      },
+      "frond_3": {
+        "axis": "z"
+      },
+      "frond_4": {
+        "axis": "z"
+      },
+      "frond_5": {
+        "axis": "z"
+      },
+      "frond_6": {
+        "axis": "z"
+      },
+      "frond_7": {
+        "axis": "z"
+      },
+      "frond_8": {
+        "axis": "z"
+      }
+    },
+    "parts": [
+      "trunk",
+      "frond_0",
+      "frond_1",
+      "frond_2",
+      "frond_3",
+      "frond_4",
+      "frond_5",
+      "frond_6",
+      "frond_7",
+      "frond_8",
+      "coconuts"
+    ],
+    "animatable": true,
+    "scale_class": "indonesian",
+    "origin_offset_m": {
+      "x": 0.735,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "makanan_nasi": {
+    "title": "Nasi Piring",
+    "class": "food",
+    "category": "food",
+    "describe": "Sepiring nasi dengan lauk, skala meja sebenarnya.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.28,
+      "y": 0.105,
+      "z": 0.28
+    },
+    "mesh_count": 1,
+    "triangle_count": 380,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "nasi"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "makanan_mie": {
+    "title": "Mie Goreng",
+    "class": "food",
+    "category": "food",
+    "describe": "Semangkuk mie dengan sumpit, skala meja sebenarnya.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.29,
+      "y": 0.245,
+      "z": 0.205
+    },
+    "mesh_count": 1,
+    "triangle_count": 516,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "mie"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.04,
+      "z": -0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "makanan_sate": {
+    "title": "Sate",
+    "class": "food",
+    "category": "food",
+    "describe": "Lima tusuk sate dengan saus kacang, skala meja sebenarnya.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.3,
+      "y": 0.067,
+      "z": 0.3
+    },
+    "mesh_count": 1,
+    "triangle_count": 462,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "sate"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "es_teh": {
+    "title": "Es Teh",
+    "class": "food",
+    "category": "food",
+    "describe": "Segelas es teh dengan es batu dan sedotan, skala meja sebenarnya.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.104,
+      "y": 0.262,
+      "z": 0.094
+    },
+    "mesh_count": 1,
+    "triangle_count": 160,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "es_teh"
+    ],
+    "animatable": false,
+    "scale_class": "food-true",
+    "origin_offset_m": {
+      "x": 0.004,
+      "z": -0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "payung": {
+    "title": "Payung",
+    "class": "prop",
+    "category": "props",
+    "describe": "Payung tangan; canopy dan shaft terpisah.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 1.407,
+      "y": 1.433,
+      "z": 1.41
+    },
+    "mesh_count": 2,
+    "triangle_count": 1004,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "canopy",
+      "shaft"
+    ],
+    "animatable": false,
+    "scale_class": "street-prop-true",
+    "origin_offset_m": {
+      "x": 0.003,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "payung_pantai": {
+    "title": "Payung Pantai",
+    "class": "nature",
+    "category": "nature",
+    "describe": "Payung pantai besar.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.299,
+      "y": 2.233,
+      "z": 2.304
+    },
+    "mesh_count": 2,
+    "triangle_count": 904,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "umbrella",
+      "canopy"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.205,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "perahu": {
+    "title": "Perahu",
+    "class": "vehicle-light",
+    "category": "nature",
+    "describe": "Perahu nelayan bercadik dengan layar.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.735,
+      "y": 2.755,
+      "z": 4.155
+    },
+    "mesh_count": 1,
+    "triangle_count": 340,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "perahu"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.003,
+      "z": 0.052
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "batu_hutan": {
+    "title": "Batu Hutan",
+    "class": "nature",
+    "category": "nature",
+    "describe": "Kelompok batu berlumut.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 1.82,
+      "y": 0.792,
+      "z": 1.288
+    },
+    "mesh_count": 1,
+    "triangle_count": 664,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "rocks"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.04,
+      "z": 0.027
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "jamur": {
+    "title": "Jamur",
+    "class": "nature",
+    "category": "nature",
+    "describe": "Jamur merah berbintik putih, tiga ukuran.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.869,
+      "y": 0.47,
+      "z": 0.507
+    },
+    "mesh_count": 3,
+    "triangle_count": 1464,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "mushroom",
+      "mushroom_2",
+      "mushroom_3"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.032,
+      "z": 0.049
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "gunung": {
+    "title": "Gunung",
+    "class": "nature",
+    "category": "nature",
+    "describe": "Gunung berkerucut dengan puncak salju dan pepohonan; latar jauh.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 7.25,
+      "y": 3.045,
+      "z": 5.161
+    },
+    "mesh_count": 1,
+    "triangle_count": 864,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "mountain"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": -0.075,
+      "z": -0.38
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "pagar_kebun": {
+    "title": "Pagar Kebun",
+    "class": "prop",
+    "category": "nature",
+    "describe": "Pagar kayu kebun.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 3.17,
+      "y": 0.97,
+      "z": 0.17
+    },
+    "mesh_count": 1,
+    "triangle_count": 192,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "fence"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "tanaman_kebun": {
+    "title": "Tanaman Kebun",
+    "class": "nature",
+    "category": "nature",
+    "describe": "Bedeng tanaman tomat.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 1.5,
+      "y": 0.735,
+      "z": 0.9
+    },
+    "mesh_count": 1,
+    "triangle_count": 5508,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "crop"
+    ],
+    "animatable": false,
+    "scale_class": "nature",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "meja_kelas": {
+    "title": "Meja Kelas",
+    "class": "furniture",
+    "category": "furniture",
+    "describe": "Meja + kursi kelas dengan buku.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.68,
+      "y": 0.935,
+      "z": 1.085
+    },
+    "mesh_count": 2,
+    "triangle_count": 192,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "desk",
+      "chair"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.302
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "papan_tulis": {
+    "title": "Papan Tulis",
+    "class": "furniture",
+    "category": "furniture",
+    "describe": "Papan tulis hijau ABC 123 dengan kapur.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.42,
+      "y": 2.145,
+      "z": 0.195
+    },
+    "mesh_count": 1,
+    "triangle_count": 732,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "board"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.033
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "dapur_set": {
+    "title": "Dapur Set",
+    "class": "furniture",
+    "category": "furniture",
+    "describe": "Kitchen set: kompor+panci, wastafel, lemari atas, toples bumbu.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 2.6,
+      "y": 2.425,
+      "z": 0.745
+    },
+    "mesh_count": 1,
+    "triangle_count": 968,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "kitchen"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.003
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "rak_toko": {
+    "title": "Rak Toko",
+    "class": "furniture",
+    "category": "retail",
+    "describe": "Rak toko dengan botol dan kotak produk, papan TOKO.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 1.97,
+      "y": 2.065,
+      "z": 0.59
+    },
+    "mesh_count": 1,
+    "triangle_count": 2220,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {},
+    "parts": [
+      "shelf"
+    ],
+    "animatable": false,
+    "scale_class": "furniture-true",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.025
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "npc_ojek": {
+    "title": "Ojek NPC",
+    "class": "character",
+    "category": "characters",
+    "describe": "NPC ojek jaket hijau; kepala/lengan/kaki bisa dianimasikan, wajah terbaca.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.817,
+      "z": 0.607
+    },
+    "mesh_count": 6,
+    "triangle_count": 756,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.055
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "npc_satpam": {
+    "title": "Satpam NPC",
+    "class": "character",
+    "category": "characters",
+    "describe": "NPC satpam kemeja putih topi; kepala/lengan/kaki bisa dianimasikan.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.822,
+      "z": 0.607
+    },
+    "mesh_count": 6,
+    "triangle_count": 336,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.055
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "npc_siswa": {
+    "title": "Siswa NPC",
+    "class": "character",
+    "category": "characters",
+    "describe": "NPC siswa seragam merah-putih + ransel; kepala/lengan/kaki bisa dianimasikan.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.785,
+      "z": 0.589
+    },
+    "mesh_count": 6,
+    "triangle_count": 300,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": -0.064
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  },
+  "npc_pedagang": {
+    "title": "Pedagang NPC",
+    "class": "character",
+    "category": "characters",
+    "describe": "NPC pedagang berpeci; kepala/lengan/kaki bisa dianimasikan.",
+    "license": "Original procedural geometry created for Nbill27 Edition",
+    "size_m": {
+      "x": 0.92,
+      "y": 1.845,
+      "z": 0.478
+    },
+    "mesh_count": 6,
+    "triangle_count": 324,
+    "front": "+Z",
+    "format": "glb",
+    "rigged": {
+      "right_leg": {
+        "axis": "x"
+      },
+      "left_leg": {
+        "axis": "x"
+      },
+      "right_arm": {
+        "axis": "x"
+      },
+      "left_arm": {
+        "axis": "x"
+      },
+      "head": {
+        "axis": "y"
+      }
+    },
+    "parts": [
+      "right_leg",
+      "left_leg",
+      "torso",
+      "right_arm",
+      "left_arm",
+      "head"
+    ],
+    "animatable": true,
+    "scale_class": "character",
+    "origin_offset_m": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "pivot": "repaired: node translation = part pivot (wheel centre, limb top, door hinge, head neck, tail base)",
+    "source": "new-original-geometry"
+  }
+}
