@@ -1,0 +1,39 @@
+{
+  "title": "Nbill27 Asset Library Integration Test",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": false,
+  "sfx": false,
+  "places": [
+    {
+      "name": "Nbill27 suburban asset showcase",
+      "lines": [
+        1
+      ],
+      "build": "world:suburb",
+      "theme": "sunny",
+      "seed": 27,
+      "models": [
+        "house_suburban",
+        "cafe_shop",
+        "town_hall",
+        "police_cruiser",
+        "taxi",
+        "npc_police",
+        "street_lamp",
+        "recycling_station",
+        "flower_planter",
+        "bicycle"
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "line": "A sunny Roblox-style town showcasing the Nbill27 3D asset library.",
+      "style": "town",
+      "scene": "nbill27-asset-showcase",
+      "seconds": 8
+    }
+  ]
+}

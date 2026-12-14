@@ -1,0 +1,358 @@
+{
+ "title": "Di Kota Ini, Tertawa Menjatuhkan Koin Emas",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-fast"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "sound": {
+  "mood": "playful",
+  "bed": "city",
+  "music": -14
+ },
+ "sfx": false,
+ "keys": [
+  "tawa",
+  "koin",
+  "emas",
+  "seratus",
+  "seribu",
+  "bebek",
+  "raksasa"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "alun-alun kota koin",
+   "lines": [
+    "1-12"
+   ],
+   "build": "world:plaza",
+   "models": []
+  }
+ ],
+ "beats": [
+  {
+   "line": "Di kota ini, satu tawa saja menjatuhkan koin emas dari langit!",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "tawa",
+     "label": "laugh"
+    },
+    {
+     "word": "menjatuhkan",
+     "label": "coin-fall"
+    },
+    {
+     "word": "koin",
+     "label": "coin"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "laugh_small",
+     "at": "tawa"
+    },
+    {
+     "sound": "cash",
+     "at": "koin"
+    },
+    {
+     "sound": "sparkle_pop",
+     "at": "emas"
+    }
+   ]
+  },
+  {
+   "line": "Pagi ini, Raka tertawa melihat layangan nyangkut di pohon.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "tertawa",
+     "label": "laugh"
+    },
+    {
+     "word": "layangan",
+     "label": "kite"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "laugh_small",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Satu koin jatuh tepat di topinya.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "koin",
+     "label": "coin"
+    },
+    {
+     "word": "jatuh",
+     "label": "coin-land"
+    },
+    {
+     "word": "topinya",
+     "label": "hat"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cash",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "line": "Teman-temannya ikut tertawa, dan koin mulai berjatuhan di mana-mana.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "tertawa",
+     "label": "laugh"
+    },
+    {
+     "word": "berjatuhan",
+     "label": "coin-rain"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    },
+    {
+     "sound": "cash",
+     "at": "berjatuhan"
+    },
+    {
+     "sound": "coin_rain",
+     "at": "berjatuhan"
+    }
+   ]
+  },
+  {
+   "line": "Dalam sepuluh detik, mereka mengumpulkan seratus koin emas.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "mengumpulkan",
+     "label": "collect"
+    },
+    {
+     "word": "seratus",
+     "label": "counter-100"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cash",
+     "at": "seratus"
+    },
+    {
+     "sound": "sparkle_pop",
+     "at": "emas"
+    }
+   ]
+  },
+  {
+   "line": "Pak Lurah datang membawa karung paling besar di kota.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "datang",
+     "label": "lurah-arrive"
+    },
+    {
+     "word": "karung",
+     "label": "sack"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "datang"
+    }
+   ]
+  },
+  {
+   "line": "Tapi semakin keras semua tertawa, semakin deras hujan koinnya.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "tertawa",
+     "label": "laugh"
+    },
+    {
+     "word": "deras",
+     "label": "coin-heavy"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    },
+    {
+     "sound": "coin_rain",
+     "at": "deras"
+    }
+   ]
+  },
+  {
+   "line": "Tiba-tiba tanah bergetar, dan semua orang berhenti tertawa.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "bergetar",
+     "label": "quake"
+    },
+    {
+     "word": "berhenti",
+     "label": "stop-laugh"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergetar"
+    }
+   ]
+  },
+  {
+   "line": "Dari balik gerbang muncul bebek emas raksasa setinggi rumah.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "muncul",
+     "label": "duck-reveal"
+    },
+    {
+     "word": "bebek",
+     "label": "duck"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    },
+    {
+     "sound": "thud_big",
+     "at": "raksasa"
+    },
+    {
+     "sound": "quack",
+     "at": "bebek"
+    }
+   ]
+  },
+  {
+   "line": "Bebek itu duduk di atas gunung koin dan ikut tertawa.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "duduk",
+     "label": "duck-sit"
+    },
+    {
+     "word": "tertawa",
+     "label": "duck-laugh"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "duduk"
+    },
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    },
+    {
+     "sound": "quack",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Seketika seribu koin meledak seperti kembang api emas.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "seribu",
+     "label": "counter-1000"
+    },
+    {
+     "word": "meledak",
+     "label": "coin-explosion"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cash",
+     "at": "seribu"
+    },
+    {
+     "sound": "sparkle_pop",
+     "at": "meledak"
+    }
+   ]
+  },
+  {
+   "line": "Sekarang kota ini punya aturan baru: tertawa secukupnya, jangan sampai bebeknya datang lagi.",
+   "scene": "townrule-example",
+   "style": "town",
+   "actions": [
+    {
+     "word": "aturan",
+     "label": "new-rule"
+    },
+    {
+     "word": "jangan",
+     "label": "warning"
+    },
+    {
+     "word": "datang",
+     "label": "duck-return"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "laugh_small",
+     "at": "secukupnya"
+    }
+   ]
+  }
+ ]
+}
